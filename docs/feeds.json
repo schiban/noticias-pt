@@ -1,63 +1,93 @@
 {
-  "updated": "2026-12-19T11:26:12.272519+00:00",
+  "updated": "2026-12-19T15:59:27.364192+00:00",
   "articles": [
     {
       "sourceId": "observador",
       "sourceName": "Observador",
       "color": "#e8a84c",
-      "title": "Inpaer instala unidade de produção de aeronaves em Viseu",
-      "link": "https://observador.pt/2026/12/19/unidade-de-producao-de-aeronaves-da-inpaer-vai-instalar-se-em-viseu-num-investimento-de-165-milhoes/",
-      "pubDate": "Sat, 19 Dec 2026 11:18:22 +0000",
-      "description": "A Inpaer, que tem uma parceria com a Texas Aircraft, vai instalar uma unidade de produção de aeronaves em Viseu. Será um investimento de 16,5 milhões de euros, anunciou a autarquia.",
-      "thumbnail": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:1200:673:nowe:0:135/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/12/19111727/inpaer-campinas-fachada-do-hangar-24.webp"
+      "title": "Transportadora GLS vítima de ataque informático em Espanha",
+      "link": "https://observador.pt/2026/12/19/transportadora-gls-vitima-de-ataque-informatico-em-espanha-houve-acesso-a-dados-de-utilizadores/",
+      "pubDate": "Sat, 19 Dec 2026 15:43:10 +0000",
+      "description": "A GLS Spain confirmou que foi alvo de um ataque informático, revelando que houve acesso a informações como nomes, números de telefone e emails de remetentes e destinatários.",
+      "thumbnail": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:2848:1599:nowe:0:221/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/12/19150116/operations-madrid-hub-employees-moving-parcels.webp"
     },
     {
       "sourceId": "observador",
       "sourceName": "Observador",
       "color": "#e8a84c",
-      "title": "As notícias das 11h",
-      "link": "https://observador.pt/programas/noticiario/as-noticias-das-11h-1362/",
-      "pubDate": "Sat, 19 Dec 2026 11:15:28 +0000",
-      "description": "As notícias na Rádio Observador. Aconteça o que acontecer.",
+      "title": "GNR encerra estradas do maciço central da Estrela pela neve",
+      "link": "https://observador.pt/2026/12/19/gnr-encerra-estradas-do-macico-central-da-estrela-devido-a-queda-de-neve/",
+      "pubDate": "Sat, 19 Dec 2026 15:24:43 +0000",
+      "description": "Entre as 15h00 deste sábado e até às 12h00 de domingo, vigora o aviso amarelo de neve para os distritos da Guarda e Castelo Branco.",
+      "thumbnail": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:2000:1121:nowe:0:0/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/01/13095438/46240353.jpg"
+    },
+    {
+      "sourceId": "observador",
+      "sourceName": "Observador",
+      "color": "#e8a84c",
+      "title": "Marquês. Como Bava tentou descartar culpas",
+      "link": "https://observador.pt/especiais/como-bava-tentou-descartar-culpas-acusou-salgado-de-nunca-ter-conseguido-usar-um-smartphone-e-ainda-ajudou-o-mp-e-socrates/",
+      "pubDate": "Sat, 19 Dec 2026 15:24:23 +0000",
+      "description": "O ex-CEO da PT depôs durante três dias no julgamento da Operação Marquês. O Observador cruza as suas declarações com as imputações da acusação e as afirmações de outras testemunhas-chave.",
+      "thumbnail": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:770:433:nowe:0:0/q:70/plain/https://s3.observador.pt/wp-content/uploads/2020/03/11140011/zeinal-2_770x433_acf_cropped.jpg"
+    },
+    {
+      "sourceId": "observador",
+      "sourceName": "Observador",
+      "color": "#e8a84c",
+      "title": "15h. Paulo Raimundo sugere a Seguro que vete o OE",
+      "link": "https://observador.pt/programas/noticiario/as-noticias-das-15h-2550/",
+      "pubDate": "Sat, 19 Dec 2026 15:14:18 +0000",
+      "description": "O líder do PCP diz que seria uma decisão sensata por parte de António José Seguro. Ainda, a greve dos maquinistas da CP levou à supressão de 182 comboios, sobretudo na zona de Lisboa.",
       "thumbnail": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:770:433:nowe:0:0/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/06/15153459/770-podcast-noticiario.png"
     },
     {
       "sourceId": "observador",
       "sourceName": "Observador",
       "color": "#e8a84c",
-      "title": "Altman, o CEO jogador de poker que conquistou o poder da IA",
-      "link": "https://observador.pt/especiais/sam-altman-o-jogador-de-poker-desligado-da-realidade-que-e-extremamente-bom-a-tornar-se-poderoso/",
-      "pubDate": "Sat, 19 Dec 2026 11:06:09 +0000",
-      "description": "Aprendeu \"a ler pessoas\" a jogar poker e é descrito como um homem de negócios. Ao mesmo tempo que considera \"o medo e a ansiedade em relação à IA justificados\", conquista cada vez mais poder.",
-      "thumbnail": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:1540:866:nowe:0:0/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/12/17164712/770openai.jpg"
-    },
-    {
-      "sourceId": "observador",
-      "sourceName": "Observador",
-      "color": "#e8a84c",
-      "title": "Da mesa ao bar, os novos espaços gastronómicos do Ritz",
-      "link": "https://observador.pt/2026/12/19/sonhos-de-avo-um-laboratorio-de-cocktails-e-a-primeira-head-chef-no-hotel-todas-as-novidades-do-ritz-four-seasons/",
-      "pubDate": "Sat, 19 Dec 2026 11:04:14 +0000",
-      "description": "Um wine bar que brinda a Almada Negreiros, uma Galeria 59 que escuta o búzio de Lagoa Henriques e \"ao fim de 67 anos um bar de cocktails\". O Ritz está diferente, mas como sempre.",
-      "thumbnail": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:1919:1079:nowe:0:100/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/12/18105132/lis-galeria59-202611-11.jpg"
-    },
-    {
-      "sourceId": "observador",
-      "sourceName": "Observador",
-      "color": "#e8a84c",
-      "title": "Não subestimem André Ventura porque ele tem um plano",
-      "link": "https://observador.pt/opiniao/nao-subestimem-andre-ventura-porque-ele-tem-um-plano/",
-      "pubDate": "Sat, 19 Dec 2026 11:00:42 +0000",
-      "description": "Quando defende medidas “de esquerda”, Ventura não está a improvisar por ter ficado assustado com a sondagem mais recente ou com uma manifestação de rua. Está, simplesmente, a cumprir um plano antigo.",
-      "thumbnail": "https://wm.observador.pt/wm-op/wide-circle/https%3A%2F%2Fbordalo.observador.pt%2Fv2%2Frs%3Afill%3A303%3A303%2Fc%3A2124%3A2124%3Anowe%3A955%3A75%2Fq%3A100%2Ff%3Apng%2Fplain%2Fhttps%3A%2F%2Fs3.observador.pt%2Fwp-content%2Fuploads%2F2026%2F04%2F23151538%2Fjporfirio-retratos-redacao-2026-01-81-scaled.jpg"
+      "title": "Quando saí do meu país por não ter medicação",
+      "link": "https://observador.pt/especiais/quando-sai-do-meu-pais-por-nao-ter-medicacao/",
+      "pubDate": "Sat, 19 Dec 2026 15:10:31 +0000",
+      "description": "Patrícia González deixou a Venezuela por se sentir insegura e por falta de medicamentos para a doença mental. Em Portugal encontrou o apoio de que precisou.",
+      "thumbnail": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:2500:1405:nowe:0:131/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/04/23122823/obs21042026ruioliveira000015.jpg"
     },
     {
       "sourceId": "rtp",
       "sourceName": "RTP Notícias",
       "color": "#e05252",
-      "title": "11h A GNR desmantelou uma rede de apoio ao tráfico de droga",
-      "link": "https://www.rtp.pt/noticias/noticiario-antena1/11h-a-gnr-desmantelou-uma-rede-de-apoio-ao-trafico-de-droga_a1_1786719",
-      "pubDate": "Sat, 19 Dec 2026 11:19:02 +0000",
+      "title": "Centro de Portugal integra circuito mundial de corrida de montanha",
+      "link": "https://www.rtp.pt/noticias/atletismo/centro-de-portugal-integra-circuito-mundial-de-corrida-de-montanha_d1786771",
+      "pubDate": "Sat, 19 Dec 2026 15:49:12 +0000",
+      "description": "A Taça do Mundo de Corrida de Montanha vai passar pela região Centro em 2027, com a única etapa portuguesa a realizar-se em Castro Daire, no distrito de Viseu, anunciou hoje a Turismo Centro de Portugal.",
+      "thumbnail": "https://cdn-images.rtp.pt/icm/noticias/images/2c/2cd281d8b1a793fc926763fb59e9d124.jpg?w=350&amp;q=50&amp;auto=format"
+    },
+    {
+      "sourceId": "rtp",
+      "sourceName": "RTP Notícias",
+      "color": "#e05252",
+      "title": "\"Orgulho tremendo\" por exibição ante FC Porto dá confiança ao Estrela da Amadora",
+      "link": "https://www.rtp.pt/noticias/futebol-nacional/orgulho-tremendo-por-exibicao-ante-fc-porto-da-confianca-ao-estrela-da-amadora_d1786768",
+      "pubDate": "Sat, 19 Dec 2026 15:43:55 +0000",
+      "description": "O treinador Pepa reforçou hoje o “orgulho tremendo” pelo desempenho do Estrela da Amadora frente ao FC Porto, esperando dar-lhe seguimento com uma vitória sobre o Marítimo, pela 15.ª jornada da I Liga portuguesa de futebol.",
+      "thumbnail": "https://cdn-images.rtp.pt/noticias/images/rtp-deporto_default.png?w=350&amp;q=50&amp;auto=format"
+    },
+    {
+      "sourceId": "rtp",
+      "sourceName": "RTP Notícias",
+      "color": "#e05252",
+      "title": "I Liga. Alverca-Gil Vicente",
+      "link": "https://www.rtp.pt/noticias/desporto/i-liga-alverca-gil-vicente_e1786765",
+      "pubDate": "Sat, 19 Dec 2026 15:27:26 +0000",
+      "description": "O Alverca recebe o Gil Vicente, sétimo classificado, com 21 pontos, este sábado, pelas 18h00, no Complexo Desportivo do FC Alverca, com arbitragem de Luís Filipe, da associação de Lisboa.",
+      "thumbnail": "https://cdn-images.rtp.pt/icm/noticias/images/73/7376d05096f4d55e1c5ead64fe164ca9.jpg?w=350&amp;q=50&amp;auto=format"
+    },
+    {
+      "sourceId": "rtp",
+      "sourceName": "RTP Notícias",
+      "color": "#e05252",
+      "title": "15h Greve nos comboios da CP com 100% de adesão, diz o Sindicato dos Maquinistas",
+      "link": "https://www.rtp.pt/noticias/noticiario-antena1/15h-greve-nos-comboios-da-cp-com-100-de-adesao-diz-o-sindicato-dos-maquinistas_a1_1786764",
+      "pubDate": "Sat, 19 Dec 2026 15:23:03 +0000",
       "description": "",
       "thumbnail": "https://cdn-images.rtp.pt/noticias/images/antena1_default.png?w=350&amp;q=50&amp;auto=format"
     },
@@ -65,91 +95,81 @@
       "sourceId": "rtp",
       "sourceName": "RTP Notícias",
       "color": "#e05252",
-      "title": "GNR deteve três estrangeiros e desmantelou rede de apoio ao narcotráfico",
-      "link": "https://www.rtp.pt/noticias/pais/gnr-deteve-tres-estrangeiros-e-desmantelou-rede-de-apoio-ao-narcotrafico_n1786714",
-      "pubDate": "Sat, 19 Dec 2026 11:16:38 +0000",
-      "description": "A GNR deteve três estrangeiros e desmantelou uma rede de apoio ao tráfico de droga em Benavente e Torres Vedras, numa operação que permitiu apreender lanchas rápidas,14.780 litros de combustível e vários veículos pesados.",
-      "thumbnail": "https://cdn-images.rtp.pt/icm/noticias/images/a1/a1196ee6dc9c2eda80146570f8c5c20b.jpg?w=350&amp;q=50&amp;auto=format"
-    },
-    {
-      "sourceId": "rtp",
-      "sourceName": "RTP Notícias",
-      "color": "#e05252",
-      "title": "Incêndio em apartamento provoca quatro desalojados em Castelo Branco",
-      "link": "https://www.rtp.pt/noticias/pais/incendio-em-apartamento-provoca-quatro-desalojados-em-castelo-branco_n1786710",
-      "pubDate": "Sat, 19 Dec 2026 10:37:35 +0000",
-      "description": "Um incêndio num apartamento num prédio em Castelo Branco provocou esta madrugada quatro desalojados, disseram à Lusa fontes da Proteção Civil.",
-      "thumbnail": "https://cdn-images.rtp.pt/icm/noticias/images/4c/4c4d0575e2212774600b6825add4f73c.jpg?w=350&amp;q=50&amp;auto=format"
-    },
-    {
-      "sourceId": "rtp",
-      "sourceName": "RTP Notícias",
-      "color": "#e05252",
-      "title": "Primeiro órgão sinfónico 100% português já está a ser instalado na Igreja Matriz de Loulé",
-      "link": "https://www.rtp.pt/noticias/cultura/primeiro-orgao-sinfonico-100-portugues-ja-esta-a-ser-instalado-na-igreja-matriz-de-loule_n1786709",
-      "pubDate": "Sat, 19 Dec 2026 10:34:31 +0000",
-      "description": "O primeiro órgão sinfónico &quot;100% português&quot;, que será a última obra da carreira do mestre organeiro Dinarte Machado, já está a ser instalado na Igreja Matriz de Loulé e deverá ser inaugurado na primavera de 2027.",
-      "thumbnail": "https://cdn-images.rtp.pt/icm/noticias/images/ba/ba84af73ebf9b6e26119fbcac7acd45c.jpg?w=350&amp;q=50&amp;auto=format"
-    },
-    {
-      "sourceId": "rtp",
-      "sourceName": "RTP Notícias",
-      "color": "#e05252",
-      "title": "10h A GNR regista 4 mortos no 1º dia de campanha de segurança rodoviária",
-      "link": "https://www.rtp.pt/noticias/noticiario-antena1/10h-a-gnr-regista-4-mortos-no-1o-dia-de-campanha-de-seguranca-rodoviaria_a1_1786713",
-      "pubDate": "Sat, 19 Dec 2026 10:23:02 +0000",
-      "description": "",
-      "thumbnail": "https://cdn-images.rtp.pt/noticias/images/antena1_default.png?w=350&amp;q=50&amp;auto=format"
+      "title": "Prazo para propostas na privatização da SATA Handling estendido até 29 janeiro",
+      "link": "https://www.rtp.pt/noticias/economia/prazo-para-propostas-na-privatizacao-da-sata-handling-estendido-ate-29-janeiro_n1786760",
+      "pubDate": "Sat, 19 Dec 2026 15:09:26 +0000",
+      "description": "O prazo para os quatro concorrentes apresentarem propostas vinculativas à privatização da SATA Handling foi estendido até 29 de janeiro de 2027 para garantir &quot;tempo adicional&quot; aos interessados, revelou hoje o grupo de aviação açoriano.",
+      "thumbnail": "https://cdn-images.rtp.pt/noticias/images/default_rtpnoticias.png?w=350&amp;q=50&amp;auto=format"
     },
     {
       "sourceId": "maisfutebol",
       "sourceName": "Maisfutebol",
       "color": "#4fc48a",
-      "title": "\"Ninguém fala inglês\": o desabafo de Anthony Gordon sobre a adaptação no Barcelona",
-      "link": "https://maisfutebol.iol.pt/internacional/espanha/ninguem-fala-ingles-o-desabafo-de-anthony-gordon-sobre-a-adaptacao-no-barcelona",
-      "pubDate": "Sat, 19 Dec 2026 11:00:00 +0000",
-      "description": "Avançado assume dificuldades com a barreira linguística e destaca o apoio de Eric García e Dani Olmo",
-      "thumbnail": "https://img.iol.pt/image/id/6b108afbd34e08e17ee2cfbf/250"
+      "title": "Pepa vinca orgulho: \"Não digo que encostámos o FC Porto, mas foi no limite...\"",
+      "link": "https://maisfutebol.iol.pt/estrela-amadora/liga/pepa-vinca-orgulho-nao-digo-que-encostamos-o-fc-porto-mas-foi-no-limite",
+      "pubDate": "Sat, 19 Dec 2026 15:43:55 +0000",
+      "description": "Treinador do Estrela da Amadora quer usar derrota no Dragão como combustível para a receção ao Marítimo",
+      "thumbnail": "https://img.iol.pt/image/id/6adcd7a7d34e53c759c77cf3/250"
     },
     {
       "sourceId": "maisfutebol",
       "sourceName": "Maisfutebol",
       "color": "#4fc48a",
-      "title": "Müller critica jogadores da MLS: \"A técnica não é tudo, têm de se esforçar mais\"",
-      "link": "https://maisfutebol.iol.pt/mls/internacional/muller-critica-jogadores-da-mls-a-tecnica-nao-e-tudo-tem-de-se-esforcar-mais",
-      "pubDate": "Sat, 19 Dec 2026 10:51:00 +0000",
-      "description": "Antigo avançado do Bayern Munique fez história pelos Vancouver Whitecaps na madrugada deste sábado",
-      "thumbnail": "https://img.iol.pt/image/id/6b266070d34e08e17ee2e220/250"
+      "title": "Bélgica: Zinchenko assina pelo Royal Antuérpia até ao fim da época",
+      "link": "https://maisfutebol.iol.pt/belgica/mercado-de-transferencias/belgica-zinchenko-assina-pelo-royal-antuerpia-ate-ao-fim-da-epoca",
+      "pubDate": "Sat, 19 Dec 2026 15:28:00 +0000",
+      "description": "Internacional ucraniano e ex-Arsenal e Man City não joga desde fevereiro",
+      "thumbnail": "https://img.iol.pt/image/id/6a97f93bd34ed0733ba8307f/250"
     },
     {
       "sourceId": "maisfutebol",
       "sourceName": "Maisfutebol",
       "color": "#4fc48a",
-      "title": "Mourinho: \"O melhor de 2026? Ganhar ao Real Madrid e depois vir para o Real\"",
-      "link": "https://maisfutebol.iol.pt/made-in/real-madrid/mourinho-o-melhor-de-2026-ganhar-ao-real-madrid-e-depois-vir-para-o-real",
-      "pubDate": "Sat, 19 Dec 2026 10:37:13 +0000",
-      "description": "Treinador dos merengues recorda o 4-2 pelo Benfica em janeiro e o amigo Silvino Louro, que morreu em março",
-      "thumbnail": "https://img.iol.pt/image/id/6b1d47f1d34e08e17ee2da5f/250"
+      "title": "FC Porto renova com Edu Ferreira: \"O meu objetivo é estrear-me pela equipa A\"",
+      "link": "https://maisfutebol.iol.pt/fc-porto/formacao/fc-porto-renova-com-edu-ferreira-o-meu-objetivo-e-estrear-me-pela-equipa-a",
+      "pubDate": "Sat, 19 Dec 2026 15:16:00 +0000",
+      "description": "Jovem avançado de 18 anos prolonga contrato até 2031 e fica com cláusula de rescisão fixada nos 30 milhões de euros",
+      "thumbnail": "https://img.iol.pt/image/id/6b269d8ad34e08e17ee2e22f/250"
     },
     {
       "sourceId": "maisfutebol",
       "sourceName": "Maisfutebol",
       "color": "#4fc48a",
-      "title": "VÍDEO: José Marquês homenageia Ronaldo na estreia no Mundial de dardos",
-      "link": "https://maisfutebol.iol.pt/dardos/modalidades/video-jose-marques-homenageia-ronaldo-na-estreia-no-mundial-de-dardos",
-      "pubDate": "Sat, 19 Dec 2026 10:30:19 +0000",
-      "description": "Jogador de 43 anos viveu momento marcante em Londres",
-      "thumbnail": "https://img.iol.pt/image/id/6b265c7dd34e442fdd39f854/250"
+      "title": "João Henriques: \"Os cartões não nos vão impedir de sermos nós mesmos\"",
+      "link": "https://maisfutebol.iol.pt/liga/joao-henriques/joao-henriques-os-cartoes-nao-nos-vao-impedir-de-sermos-nos-mesmos",
+      "pubDate": "Sat, 19 Dec 2026 15:14:00 +0000",
+      "description": "Treinador do Nacional antevê receção ao Moreirense e deixa uma garantia sobre os jogadores em risco de castigo",
+      "thumbnail": "https://img.iol.pt/image/id/6ae76f0dd34e53c759c78ea2/250"
     },
     {
       "sourceId": "maisfutebol",
       "sourceName": "Maisfutebol",
       "color": "#4fc48a",
-      "title": "Mourinho deixa garantia sobre Endrick: \"Se a porta estava fechada, agora ainda está mais\"",
-      "link": "https://maisfutebol.iol.pt/real-madrid/espanha/mourinho-deixa-garantia-sobre-endrick-se-a-porta-estava-fechada-agora-ainda-esta-mais",
-      "pubDate": "Sat, 19 Dec 2026 10:02:00 +0000",
-      "description": "Treinador do Real Madrid garante que o avançado brasileiro não vai a lado nenhum e assume não gostar de certos comportamentos",
-      "thumbnail": "https://img.iol.pt/image/id/6b1d483bd34e442fdd39f081/250"
+      "title": "Sp. Braga homenageia Horta pelos 500 jogos e revela camisola especial",
+      "link": "https://maisfutebol.iol.pt/sp-braga/liga/sp-braga-homenageia-horta-pelos-500-jogos-e-revela-camisola-especial",
+      "pubDate": "Sat, 19 Dec 2026 15:07:24 +0000",
+      "description": "Internacional português está no Minho há 10 anos e leva 10 golos nesta época",
+      "thumbnail": "https://img.iol.pt/image/id/6ae3a485d34e53c759c789ab/250"
+    },
+    {
+      "sourceId": "sapo",
+      "sourceName": "SAPO",
+      "color": "#9b7ee8",
+      "title": "Do Brexit ao Breturn: Reino Unido abre porta ao regresso à União Europeia",
+      "link": "https://sapo.pt/artigo/reino-unido-admite-falhanco-do-brexit-e-abre-porta-ao-regresso-a-uniao-europeia-6b264be45c76fca25f134c07",
+      "pubDate": "Sat, 19 Dec 2026 12:22:25 +0000",
+      "description": "Dez anos após o referendo do Brexit, o primeiro-ministro britânico Andy Burnham mudou o debate sobre a relação do Reino Unido com a Europa, reconhecendo os danos da saída da UE e abrindo a porta a um possível regresso.",
+      "thumbnail": "https://thumbs.web.sapo.io/?H=675&W=1200&crop=center&delay_optim=1&epic=V2%3Ak34zdmyPcROBP5QXhGjg8E5dd9sHuvMwqdKpjL02CwOjcnY0ivwJPZzm3lF9GRx9tb9nxstQgTlh1Nx1BxWYxR2S1P8qc%2BpLL4osMb%2Fyjmtul9fsWuZ3ayldWgTl2wzs"
+    },
+    {
+      "sourceId": "sapo",
+      "sourceName": "SAPO",
+      "color": "#9b7ee8",
+      "title": "Suprimidos 182 comboios devido à greve dos maquinistas",
+      "link": "https://sapo.pt/artigo/suprimidos-182-comboios-ate-as-12-horas-devido-a-greve-dos-maquinistas-6b268acf1959d570a64f7d33",
+      "pubDate": "Sat, 19 Dec 2026 14:03:29 +0000",
+      "description": "Nos urbanos de Lisboa e nos serviços Regional e longo curso mais de metade dos comboios foram cancelados",
+      "thumbnail": "https://thumbs.web.sapo.io/?H=630&W=1120&crop=center&delay_optim=1&epic=V2%3AZVtPUc5QbfCb3Ac%2BrUwmIRAVEzETSxPPr1KNdphEU%2F75FHHNj32mMsuZmvIxEEk8P%2FRANGhN%2Fyx%2FNdsM8SHo0YOqvKNRN4enYi2oeJgSMBgjURKe4jB1YSG0TjRKDFyN"
     },
     {
       "sourceId": "sapo",
@@ -165,91 +185,111 @@
       "sourceId": "sapo",
       "sourceName": "SAPO",
       "color": "#9b7ee8",
-      "title": "Fim de semana sob aviso vermelho e amarelo devido à depressão Diane",
-      "link": "https://sapo.pt/artigo/fim-de-semana-sob-aviso-vermelho-e-amarelo-devido-a-depressao-diane-6b2643763decd983fb7e4449",
-      "pubDate": "Sat, 19 Dec 2026 08:52:45 +0000",
-      "description": "Além do aviso vermelho para toda a costa de Portugal continental, foram emitidos avisos amarelos para distritos do norte e centro devido à chuva, vento e neve, por causa da passagem da depressão Diane.",
-      "thumbnail": "https://thumbs.web.sapo.io/?H=719&W=1280&crop=center&delay_optim=1&epic=V2%3ApfcFrz%2FdisETAWSzeglR5UEjqGAW3gbBOU0wGXpbehYnQbK0uKbWDIeEbr24yyaUY%2F5J91jvsuVQGh%2BERR6jlDtiyoVVDCzuKsGyyQWLSw9Ed5c5ASoBpYjbuKA5uBqy"
+      "title": "Homem suspeito de matar companheira de 18 anos em Viseu detido pela PSP",
+      "link": "https://executivedigest.sapo.pt/suspeito-de-matar-companheira-em-viseu-detido-pela-psp/",
+      "pubDate": "Sat, 19 Dec 2026 13:39:38 +0000",
+      "description": "Um homem de 26 anos foi detido hoje pela Polícia de Segurança Pública de Viseu por suspeita de um crime de homicídio da sua companheira, na residência de ambos, informou à Lusa fonte da Direção Nacional.",
+      "thumbnail": "https://thumbs.web.sapo.io/?H=719&W=1280&crop=center&delay_optim=1&epic=V2%3Az%2BNSx1dqlrTXzWKQWTnSYIU9EdC05BxJMq1zGSFlLXhxkhOf8Tl8Bh7EcvSrDfslQOCcjiUV0ArZEx48MZKA3S845JMpx9GNqIey6noqITwyLooxnSwsURMysCUyK4pN"
     },
     {
       "sourceId": "sapo",
       "sourceName": "SAPO",
       "color": "#9b7ee8",
-      "title": "Português condenado por fraudes de mais de quatro milhões de euros detido no Brasil",
-      "link": "https://executivedigest.sapo.pt/portugues-condenado-por-fraudes-de-mais-de-4-me-detido-no-brasil/",
-      "pubDate": "Sat, 19 Dec 2026 08:52:45 +0000",
-      "description": "Um cidadão português condenado por crimes de burla e falsificação, envolvido em esquemas fraudulentos superiores a quatro milhões de euros, foi detido na sexta-feira em Campinas, no estado brasileiro de São Paulo, para ser extraditado para...",
-      "thumbnail": "https://thumbs.web.sapo.io/?H=630&W=1120&crop=center&delay_optim=1&epic=V2%3Ao2oFzUkaRXpv77Vs8Xp0cNyb7sEVmvcsbGE2U9zuYABS8JWIIrmkqdaAXaR9x2FiiIKVbSNnegv5G6WsoyWDao7wAnOFnZ6r5BwA6Tz3sFdWMNzYAbi6MQmTykquh0Or"
-    },
-    {
-      "sourceId": "sapo",
-      "sourceName": "SAPO",
-      "color": "#9b7ee8",
-      "title": "GNR desmantela rede de apoio ao tráfico de droga em Benavente e Torres Vedras",
-      "link": "https://sapo.pt/artigo/gnr-desmantela-rede-de-apoio-ao-trafico-de-droga-em-benavente-e-torres-vedras-6b265e9ac9c3a018671d2136",
-      "pubDate": "Sat, 19 Dec 2026 10:41:44 +0000",
-      "description": "Operação resultou na detenção de três estrangeiros e na apreensão de lanchas rápidas, combustível e veículos pesados.",
-      "thumbnail": "https://thumbs.web.sapo.io/?H=504&W=896&crop=center&delay_optim=1&epic=V2%3AA%2BKSkdOqxIfwKLC2kdjFeAYX8b8zodekhPCylgOzJ3Gjbu%2Byi6ZKp0pO0i1Kgk%2FEhxceCmtvsLxZ8JvO86Anl%2BFncEo9eTvsCQlVimFXeBM078y4Ly1mCaKuY5R9HFbK"
-    },
-    {
-      "sourceId": "sapo",
-      "sourceName": "SAPO",
-      "color": "#9b7ee8",
-      "title": "Militar que participou na captura de Maduro condenado por ganhar 347 mil euros em apostas sobre ex-líder venezuelano",
-      "link": "https://sapo.pt/artigo/militar-que-participou-na-captura-de-maduro-condenado-por-ganhar-347-mil-euros-em-apostas-sobre-ex-lider-venezuelano-6b25d766c9c3a0186715edf7",
-      "pubDate": "Sat, 19 Dec 2026 08:52:45 +0000",
-      "description": "O militar terá usado informações privilegiadas sobre a operação para capturar o ex-Presidente da Venezuela para ganhar mais de milhares de euros em apostas.",
-      "thumbnail": "https://thumbs.web.sapo.io/?H=630&W=1120&crop=center&delay_optim=1&epic=V2%3AxYUwuVpI%2FG0x5ROoMPgQJG%2Bq1ok6WqiWRSIBHk9fG%2FK26pJ27%2B16Wxd1rEVa5wfZGbsDAqy21a8ZYKEA0yARuz7LArKKnzO%2BW1ocYl3L8R06MxJKFmRNOxBIaYxZVyHd"
+      "title": "Aviso vermelho de agitação marítima no continente prolongado",
+      "link": "https://sapo.pt/artigo/aviso-vermelho-de-agitacao-maritima-no-continente-prolongado-6b269bd11959d570a6509b3a",
+      "pubDate": "Sat, 19 Dec 2026 15:06:08 +0000",
+      "description": "10 dos 18 distritos de Portugal continental estão sob aviso vermelho de agitação marítima até às 15 horas de domingo, indicou o IPMA.",
+      "thumbnail": "https://thumbs.web.sapo.io/?H=720&W=1280&crop=center&delay_optim=1&epic=V2%3Ab%2B1Ta0dyFYNyEPM2ECAo%2BLHLoB5zenbU5ATnPEArxx81LrmigBPn5TNW8bTh%2BbBQ%2B%2Fji7Xztja%2F%2FC9BmZ6L3B4PzkkT7EztM0b0fTLDVDjVNkTlT64JlMKQ31kstVUdB"
     },
     {
       "sourceId": "nam",
       "sourceName": "Notícias ao Minuto",
       "color": "#e07a5f",
-      "title": "Homem detido pela GNR por ameaçar mãe e irmãos na Trofa",
-      "link": "https://www.noticiasaominuto.com/pais/3102368/violencia-domestica-homem-detido-na-trofa-por-ameacar-mae-e-irmaos#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
-      "pubDate": "2026-12-19 11:10:41",
+      "title": "Fundador da Bienal de Arte de Cerveira Henrique Silva morre aos 93 anos",
+      "link": "https://www.noticiasaominuto.com/pais/3102445/fundador-da-bienal-de-arte-de-cerveira-henrique-silva-morre-aos-93-anos#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+      "pubDate": "2026-12-19 15:56:57",
       "description": "",
-      "thumbnail": "https://media-manager.noticiasaominuto.com/640/naom_683576a51eb34.webp"
+      "thumbnail": "https://media-manager.noticiasaominuto.com/640/naom_668320d203840.webp?crop_params=eyJwb3J0cmFpdCI6eyJjcm9wV2lkdGgiOjk2MCwiY3JvcEhlaWdodCI6MTcwNywiY3JvcFgiOjcyMSwiY3JvcFkiOjB9fQ=="
     },
     {
       "sourceId": "nam",
       "sourceName": "Notícias ao Minuto",
       "color": "#e07a5f",
-      "title": "Neemias Queta lesionou-se na nona vitória seguida dos Celtics na NBA",
-      "link": "https://www.noticiasaominuto.com/desporto/3102374/neemias-queta-lesionou-se-na-nona-vitoria-seguida-dos-celtics-na-nba#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
-      "pubDate": "2026-12-19 11:04:43",
+      "title": "BE questiona Governo sobre detenção de jornalista da CMTV em serviço",
+      "link": "https://www.noticiasaominuto.com/politica/3102442/be-questiona-governo-sobre-detencao-de-jornalista-da-cmtv-em-servico#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+      "pubDate": "2026-12-19 15:55:24",
       "description": "",
-      "thumbnail": "https://media-manager.noticiasaominuto.com/640/naom_6b2664deed8ba.webp"
+      "thumbnail": "https://media-manager.noticiasaominuto.com/640/naom_67f91e7debe20.webp?crop_params=eyJsYW5kc2NhcGUiOnsiY3JvcFdpZHRoIjoyMzkxLCJjcm9wSGVpZ2h0IjoxMzQ1LCJjcm9wWCI6NzIsImNyb3BZIjo1Nn0sInBvcnRyYWl0Ijp7ImNyb3BXaWR0aCI6OTYwLCJjcm9wSGVpZ2h0IjoxNzA3LCJjcm9wWCI6NjcyLCJjcm9wWSI6MH19"
     },
     {
       "sourceId": "nam",
       "sourceName": "Notícias ao Minuto",
       "color": "#e07a5f",
-      "title": "5 signos que vão receber surpresa inesperada do universo antes do Natal",
-      "link": "https://www.noticiasaominuto.com/lifestyle/3099266/5-signos-que-vao-receber-surpresa-inesperada-do-universo-antes-do-natal#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
-      "pubDate": "2026-12-19 11:00:22",
+      "title": "Quadro \"Agnus Dei\" de Josefa de Óbidos vai para Museu Machado de Castro",
+      "link": "https://www.noticiasaominuto.com/cultura/3102376/quadro-agnus-dei-de-josefa-de-obidos-vai-para-museu-nacional-machado-de-castro#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+      "pubDate": "2026-12-19 15:51:37",
       "description": "",
-      "thumbnail": "https://media-manager.noticiasaominuto.com/640/naom_6b1fedc77296b.webp?crop_params=eyJsYW5kc2NhcGUiOnsiY3JvcFdpZHRoIjoyNTYzLCJjcm9wSGVpZ2h0IjoxNDQyLCJjcm9wWCI6LTIsImNyb3BZIjo1Nn0sInBvcnRyYWl0Ijp7ImNyb3BXaWR0aCI6OTU5LCJjcm9wSGVpZ2h0IjoxNzA1LCJjcm9wWCI6MTAwMywiY3JvcFkiOjB9fQ=="
+      "thumbnail": "https://media-manager.noticiasaominuto.com/640/naom_570e1e1502ef2.webp?crop_params=eyJsYW5kc2NhcGUiOnsiY3JvcFdpZHRoIjoxNDU2LCJjcm9wSGVpZ2h0Ijo4MTksImNyb3BYIjoyMCwiY3JvcFkiOjM4NX0sInBvcnRyYWl0Ijp7ImNyb3BXaWR0aCI6ODM1LCJjcm9wSGVpZ2h0IjoxNDg1LCJjcm9wWCI6MzQzLCJjcm9wWSI6MH19"
     },
     {
       "sourceId": "nam",
       "sourceName": "Notícias ao Minuto",
       "color": "#e07a5f",
-      "title": "Homem de 23 anos fica em prisão preventiva por agredir mãe na Nazaré",
-      "link": "https://www.noticiasaominuto.com/pais/3102372/homem-de-23-anos-fica-em-prisao-preventiva-por-agredir-mae-na-nazare#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
-      "pubDate": "2026-12-19 10:33:21",
+      "title": "BE questiona governo sobre descargas poluentes no rio Corgo em Vila Real",
+      "link": "https://www.noticiasaominuto.com/pais/3102426/be-questiona-governo-sobre-descargas-poluentes-no-rio-corgo-em-vila-real#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+      "pubDate": "2026-12-19 15:50:34",
       "description": "",
-      "thumbnail": "https://media-manager.noticiasaominuto.com/640/naom_5e7d01e70a251.webp"
+      "thumbnail": "https://media-manager.noticiasaominuto.com/640/naom_6196681a4954c.webp"
     },
     {
       "sourceId": "nam",
       "sourceName": "Notícias ao Minuto",
       "color": "#e07a5f",
-      "title": "China não envia ministro do ambiente a reunião pela 1.ª vez em 12 anos",
-      "link": "https://www.noticiasaominuto.com/mundo/3102371/china-nao-envia-ministro-a-reuniao-ambiental-no-japao-pela-primeira-vez-em-12-anos#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
-      "pubDate": "2026-12-19 10:31:56",
+      "title": "Corte na ajuda humanitária ameaça mais de 150.000 crianças no Afeganistão",
+      "link": "https://www.noticiasaominuto.com/mundo/3102428/onu-alerta-que-corte-na-ajuda-humanitaria-ameaca-mais-de-150000-criancas-no-afeganistao#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+      "pubDate": "2026-12-19 15:45:20",
       "description": "",
-      "thumbnail": "https://media-manager.noticiasaominuto.com/640/naom_6b265e8f3fc59.webp"
+      "thumbnail": "https://media-manager.noticiasaominuto.com/640/naom_6182396cdfcbf.webp?crop_params=eyJsYW5kc2NhcGUiOnsiY3JvcFdpZHRoIjoyNDkwLCJjcm9wSGVpZ2h0IjoxNDAxLCJjcm9wWCI6MTgsImNyb3BZIjoyNzl9LCJwb3J0cmFpdCI6eyJjcm9wV2lkdGgiOjk1OCwiY3JvcEhlaWdodCI6MTcwMywiY3JvcFgiOjc3NSwiY3JvcFkiOjB9fQ=="
+    },
+    {
+      "sourceId": "pplware",
+      "sourceName": "Pplware",
+      "color": "#5bc4d4",
+      "title": "Afinal, quantos satélites estão em órbita e quantos pertencem à Starlink?",
+      "link": "https://pplware.sapo.pt/ciencia/afinal-quantos-satelites-estao-em-orbita-e-quantos-pertencem-a-starlink/",
+      "pubDate": "Sat, 19 Dec 2026 15:00:00 +0000",
+      "description": "A órbita da Terra nunca esteve tão cheia, e uma só empresa ocupa a maior parte desse espaço. Afinal, quantos satélites andam lá em cima e que fatia pertence à Starlink, da SpaceX? Os números mais recentes As contas mais seguidas no setor são feitas pelo astrofísico Jonathan McDowell, que mantém um c",
+      "thumbnail": ""
+    },
+    {
+      "sourceId": "pplware",
+      "sourceName": "Pplware",
+      "color": "#5bc4d4",
+      "title": "Rustyfiles: este explorador de ficheiros é 17 vezes mais rápido do que o do Windows",
+      "link": "https://pplware.sapo.pt/software/rustyfiles-este-explorador-de-ficheiros-e-17-vezes-mais-rapido-do-que-o-do-windows/",
+      "pubDate": "Sat, 19 Dec 2026 14:00:35 +0000",
+      "description": "O rustyfiles é um gestor de ficheiros gratuito e open-source para Windows e macOS, criado como alternativa ao Explorador de Ficheiros. Foi escrito de raiz em Rust e, nos testes publicados pelo autor, é até 17 vezes mais rápido do que a ferramenta da Microsoft. Um gestor de ficheiros feito de raiz Ap",
+      "thumbnail": ""
+    },
+    {
+      "sourceId": "pplware",
+      "sourceName": "Pplware",
+      "color": "#5bc4d4",
+      "title": "Fortinet alerta: ciberataques serão mais rápidos e sofisticados com recurso à IA em 2027",
+      "link": "https://pplware.sapo.pt/internet/seguranca/fortinet-alerta-ciberataques-serao-mais-rapidos-e-sofisticados-com-recurso-a-ia-em-2027/",
+      "pubDate": "Sat, 19 Dec 2026 13:00:00 +0000",
+      "description": "A inteligência artificial (IA) deverá tornar os ciberataques mais rápidos, sofisticados e difíceis de detetar em 2027. A previsão é da Fortinet, que, através da sua unidade de investigação FortiGuard Labs, publicou um relatório sobre a evolução das ciberameaças e os principais desafios de cibersegur",
+      "thumbnail": ""
+    },
+    {
+      "sourceId": "pplware",
+      "sourceName": "Pplware",
+      "color": "#5bc4d4",
+      "title": "Rússia tem nova estratégia contra as VPN: mexer na carteira dos utilizadores!",
+      "link": "https://pplware.sapo.pt/internet/russia-tem-nova-estrategia-contra-as-vpn-mexer-na-carteira-dos-utilizadores/",
+      "pubDate": "Sat, 19 Dec 2026 12:00:00 +0000",
+      "description": "A proposta em discussão na Rússia prevê custos adicionais para quem ultrapassar um limite mensal de 50 GB de tráfego internacional na Internet móvel. A medida poderá também afetar utilizadores que não recorrem a redes privadas virtuais (em inglês, VPN). A Rússia estará a preparar uma nova forma de c",
+      "thumbnail": ""
     },
     {
       "sourceId": "pplware",
@@ -262,93 +302,53 @@
       "thumbnail": ""
     },
     {
-      "sourceId": "pplware",
-      "sourceName": "Pplware",
-      "color": "#5bc4d4",
-      "title": "Há mais um documento que pode adicionar à app gov.pt",
-      "link": "https://pplware.sapo.pt/informacao/ha-mais-um-documento-que-pode-adicionar-a-app-gov-pt-4/",
-      "pubDate": "Sat, 19 Dec 2026 10:00:00 +0000",
-      "description": "A app gov.pt continua a ganhar novas funcionalidades e passa agora a disponibilizar mais um documento oficial em formato digital. Saiba qual o novo documento. O AMIM é um documento que comprova o grau de incapacidade de uma pessoa, permitindo o acesso a diversos benefícios e direitos previstos na le",
-      "thumbnail": ""
-    },
-    {
-      "sourceId": "pplware",
-      "sourceName": "Pplware",
-      "color": "#5bc4d4",
-      "title": "Entrevista no LinkedIn abriu porta ao ataque à 1Password: saiba como aconteceu",
-      "link": "https://pplware.sapo.pt/internet/seguranca/ataque-1password-falsa-entrevista-linkedin/",
-      "pubDate": "Sat, 19 Dec 2026 09:00:00 +0000",
-      "description": "O ataque à 1Password divulgado no final de novembro não começou numa falha exótica de servidor. Tudo partiu de um golpe clássico de engenharia social que a própria empresa acaba de detalhar: um dos seus programadores aceitou entrar num falso processo de recrutamento através do LinkedIn. Um falso rec",
-      "thumbnail": ""
-    },
-    {
-      "sourceId": "pplware",
-      "sourceName": "Pplware",
-      "color": "#5bc4d4",
-      "title": "Vendas de elétricos batem recorde na Europa! China trava e ninguém esperava",
-      "link": "https://pplware.sapo.pt/motores/vendas-carros-eletricos-recorde-novembro-2026-europa-china/",
-      "pubDate": "Sat, 19 Dec 2026 08:00:00 +0000",
-      "description": "Os carros elétricos nunca tinham vendido tanto em 2026 como em novembro. Dados da Benchmark Mineral Intelligence apontam para 2,26 milhões de veículos entregues em todo o mundo, mais 11% face a novembro de 2025 e 8% acima de outubro. Nos primeiros onze meses do ano, o total chega aos 19,9 milhões, u",
-      "thumbnail": ""
-    },
-    {
-      "sourceId": "pplware",
-      "sourceName": "Pplware",
-      "color": "#5bc4d4",
-      "title": "Bug no Windows 11 para atualizações e Microsoft sugere reinstalar o sistema",
-      "link": "https://pplware.sapo.pt/microsoft/windows/bug-windows-11-erro-0x800f081f-microsoft-sugere-reinstalar-sistema/",
-      "pubDate": "Sat, 19 Dec 2026 07:00:00 +0000",
-      "description": "Quem tentou instalar as atualizações de dezembro no Windows 11 nos últimos dias pode ter esbarrado num bloqueio teimoso. A transferência decorre sem problemas, a instalação arranca e chega mesmo aos 99% antes de falhar com o erro 0x800f081f. Esta falha afeta o pacote de segurança do Patch Tuesday, K",
+      "sourceId": "autosport",
+      "sourceName": "Autosport",
+      "color": "#f0c040",
+      "title": "Jacky Ickx: o Rei da chuva que também ‘reinou’ nas areias do Dakar",
+      "link": "https://www.autosport.pt/todooterreno/jacky-ickx-o-rei-da-chuva-que-tambem-reinou-nas-areias-do-dakar/",
+      "pubDate": "Sat, 19 Dec 2026 14:09:28 +0000",
+      "description": "Jacky Ickx participou em 14 edições do Dakar, conquistou uma vitória à geral, em 1983, e somou 29 triunfos em etapas. Ao longo desse percurso na prova africana, o piloto passou por várias marcas e navegadores, encerrando o seu historial competitivo em 2000 ao lado da filha, Vanina.Como se sabe, Jack",
       "thumbnail": ""
     },
     {
       "sourceId": "autosport",
       "sourceName": "Autosport",
       "color": "#f0c040",
-      "title": "Ralis perdidos do WRC, Marrocos (1973-1976): A 1ª maratona das areias, bem antes do Dakar",
-      "link": "https://www.autosport.pt/ralis/wrc/ralis-perdidos-do-wrc-marrocos-1973-1976-a-primeira-maratona-das-areias/",
-      "pubDate": "Sat, 19 Dec 2026 09:45:00 +0000",
-      "description": "Muito antes do rali mais famoso do mundo &#8211; o Dakar &#8211; rumar às areias marroquinas, as pistas daquele país já serviam de palco para verdadeiras epopeias do automobilismo. O Rali de Marrocos pode definir-se como o verdadeiro precursor das grandes maratonas pelas pistas arenosas africanas.A ",
+      "title": "Rui Carneiro e Fausto Mota alinham no Dakar 2027 com um Taurus T3 Max da RC Motorsport",
+      "link": "https://www.autosport.pt/todooterreno/rui-carneiro-e-fausto-mota-alinham-no-dakar-2027-com-um-taurus-t3-max-da-rc-motorsport/",
+      "pubDate": "Sat, 19 Dec 2026 13:54:19 +0000",
+      "description": "Rui Carneiro e Fausto Mota vão participar no Dakar 2027 ao volante de um Taurus T3 Max, na classe T3.1 (protótipos ligeiros), com a RC Motorsport. A dupla chega depois de ter concluído o Dakar 2026 na 18ª posição da categoria Challenger. A assistência técnica fica a cargo da BBR Motorsport, e o obje",
       "thumbnail": ""
     },
     {
       "sourceId": "autosport",
       "sourceName": "Autosport",
       "color": "#f0c040",
-      "title": "Ano de sonho para a Campos Racing: primeiro título de equipas na Fórmula 2, época com três títulos",
-      "link": "https://www.autosport.pt/velocidade/ano-de-sonho-para-a-campos-racing-primeiro-titulo-de-equipas-na-formula-2-epoca-com-tres-titulos/",
-      "pubDate": "Sat, 19 Dec 2026 09:40:06 +0000",
-      "description": "A Campos Racing sagrou-se pela primeira vez campeã de equipas na FIA Fórmula 2 em 2026. O resultado encerra uma época em que a estrutura espanhola conquistou três dos quatro títulos disponíveis entre a Fórmula 2 e a FIA Fórmula 3. Ao longo do campeonato, a equipa registou vitórias e resultados que b",
+      "title": "Hyundai confirma que Rally1 WRC Kit Car só lá mais para a frente",
+      "link": "https://www.autosport.pt/ralis/hyundai-confirma-que-rally1-wrc-kit-car-so-la-mais-para-a-frente/",
+      "pubDate": "Sat, 19 Dec 2026 12:01:00 +0000",
+      "description": "A nova versão do Hyundai i20 N Rally2 Step3 ou Evo, foi visto a testar nos Alpes e a Hyundai clarificou publicamente as especulações sobre o carro avistado em testes, garantindo que ninguém na estrutura está a falar do kit neste momento e que o carro que está a ser testado é apenas o Rally2, [&#8230",
       "thumbnail": ""
     },
     {
       "sourceId": "autosport",
       "sourceName": "Autosport",
       "color": "#f0c040",
-      "title": "Ferrari admite erro na cor do Luce",
-      "link": "https://www.autosport.pt/automais/ferrari-admite-erro-na-cor-do-luce/",
-      "pubDate": "Sat, 19 Dec 2026 09:30:00 +0000",
-      "description": "Pouco mais de seis meses depois da apresentação mundial do Luce, o primeiro automóvel da Ferrari equipado apenas com motorizações elétricas, Benedetto Vigna, administrador-delegado do fabricante de Maranello, Itália, admitiu que a escolha da cor da carroçaria para a estreia do modelo foi um erro. O ",
+      "title": "Portugal leva 42 concorrentes e 29 veículos ao Rali Dakar 2027",
+      "link": "https://www.autosport.pt/todooterreno/portugal-leva-42-concorrentes-e-29-veiculos-ao-rali-dakar-2027/",
+      "pubDate": "Sat, 19 Dec 2026 11:35:32 +0000",
+      "description": "O Rali Dakar de 2027 contará com uma comitiva de 42 portugueses — mais um piloto que compete sob bandeira moçambicana — distribuídos por 29 veículos em sete categorias distintas. A edição deste ano arranca em território nacional a 9 de janeiro, em Portimão, e termina em Marraquexe, Marrocos, a 23 do",
       "thumbnail": ""
     },
     {
       "sourceId": "autosport",
       "sourceName": "Autosport",
       "color": "#f0c040",
-      "title": "Não é algo que se espere, mas o Dakar já teve neve, já lá vão 22 anos",
-      "link": "https://www.autosport.pt/todooterreno/dakar/a-neve-chegou-ao-dakar-ja-la-vao-16-anos/",
-      "pubDate": "Sat, 19 Dec 2026 08:36:00 +0000",
-      "description": "Esquece o calor abrasador, a areia a entrar por todo o lado e o suor típico do Dakar. Em 2004, a organização decidiu pregar uma partida monumental à caravana e mandou-os arrancar&#8230; a deslizar na neve!Antes sequer de cheirarem o oásis africano, os concorrentes tiveram de sobreviver a uma verdade",
-      "thumbnail": ""
-    },
-    {
-      "sourceId": "autosport",
-      "sourceName": "Autosport",
-      "color": "#f0c040",
-      "title": "Leapmotor: novo recorde de vendas",
-      "link": "https://www.autosport.pt/automais/leapmotor-novo-recorde-de-vendas/",
-      "pubDate": "Fri, 18 Dec 2026 17:51:00 +0000",
-      "description": "A Leapmotor entregou 111.823 automóveis em novembro, estabelecendo um novo máximo mensal. O fabricante chinês registou um crescimento de 59% relativamente ao mesmo mês de 2025 e de 5,4% face a outubro deste ano, acumulando, assim, oito recordes mensais consecutivos. Novembro foi também o quinto mês ",
+      "title": "Ford Racing já decidiu o motor do novo Rally1 para 2029",
+      "link": "https://www.autosport.pt/ralis/ford-racing-ja-decidiu-o-motor-do-novo-rally1-para-2029/",
+      "pubDate": "Sat, 19 Dec 2026 11:33:00 +0000",
+      "description": "A Ford Racing já decidiu como vai motorizar o novo carro Rally1, que deverá estrear-se em 2029. A informação foi confirmada por Mark Rushbrook, responsável global de competição da Ford Racing. Segundo ele, a marca já tomou uma decisão sobre o motor. Mark Rushbrook não quis dar pormenores sobre a con",
       "thumbnail": ""
     }
   ]
