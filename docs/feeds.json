@@ -1,73 +1,83 @@
 {
-  "updated": "2026-12-19T19:41:54.554598+00:00",
+  "updated": "2026-12-19T22:44:29.079352+00:00",
   "articles": [
     {
       "sourceId": "observador",
       "sourceName": "Observador",
       "color": "#e8a84c",
-      "title": "19h. Jornalista detido: Livre quer chamar MAI e PJ",
-      "link": "https://observador.pt/programas/noticiario/as-noticias-das-19h-2253/",
-      "pubDate": "Sat, 19 Dec 2026 19:13:07 +0000",
-      "description": "A PJ confirmou a detenção de um jornalista por desobediência na cobertura de um assalto em Cascais. Ainda, o presidente da Câmara de Lisboa acusa o PS de mentir sobre o Elevador da Glória.",
+      "title": "Sérvia. EUA suspeitam de ação russa em fábrica que explodiu",
+      "link": "https://observador.pt/2026/12/19/estados-unidos-suspeitam-que-secreta-militar-russa-esta-por-tras-de-explosao-em-fabrica-de-tnt-na-servia/",
+      "pubDate": "Sat, 19 Dec 2026 22:35:54 +0000",
+      "description": "Notícia é avançada pelo New York Times que cita oficiais dos serviços secretos dos Estados Unidos. Fábrica de explosivos ficou destruída e os rebentamentos mataram 14 pessoas e feriram 1.700 pessoas.",
+      "thumbnail": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:2000:1124:nowe:0:104/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/12/13165559/48289554.jpg"
+    },
+    {
+      "sourceId": "observador",
+      "sourceName": "Observador",
+      "color": "#e8a84c",
+      "title": "22h. Milhares protestam em Israel contra novo Governo",
+      "link": "https://observador.pt/programas/noticiario/as-noticias-das-22h-1917/",
+      "pubDate": "Sat, 19 Dec 2026 22:13:45 +0000",
+      "description": "Netanyahu apelou à queda do Governo de Eisenkot em protestos que condicionam Telavive. Ainda, a Proteção Civil registou 366 ocorrências pelo mau tempo.",
       "thumbnail": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:770:433:nowe:0:0/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/06/15153459/770-podcast-noticiario.png"
     },
     {
       "sourceId": "observador",
       "sourceName": "Observador",
       "color": "#e8a84c",
-      "title": "Diego foi à guerra mas não desfez o jogo marcado pela Paz",
-      "link": "https://observador.pt/2026/12/19/diego-foi-a-guerra-mas-nao-desfez-o-jogo-marcado-pela-paz-ac-milan-soma-novo-empate-frente-ao-como-e-desce-a-terceiro-da-serie-a/",
-      "pubDate": "Sat, 19 Dec 2026 19:00:19 +0000",
-      "description": "Pulisic inaugurou o marcador, Nico Paz fez o empate e AC Milan voltou a mostrar que tem falta de poder de fogo na frente para desfazer jogos mais equilibrados apesar das ações de Diego Moreira (1-1).",
-      "thumbnail": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:1508:849:nowe:0:111/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/12/19185545/ac-milan-como-nico-paz.jpg"
+      "title": "Visabeira: \"Somos completamente agnósticos à cor política”",
+      "link": "https://observador.pt/programas/sob-escuta/fernando-daniel-nunes-vice-da-visabeira-somos-completamente-agnosticos-a-cor-politica/",
+      "pubDate": "Sat, 19 Dec 2026 22:13:13 +0000",
+      "description": "Fernando Daniel Nunes é filho do fundador da Visabeira. Desempenha o cargo de vice do grupo de Viseu que já fatura 3 mil milhões de euros. Em entrevista, fala dos vários negócios da empresa.",
+      "thumbnail": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:770:433:nowe:0:0/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/12/17115602/770-podcast-sob-escuta.jpg"
     },
     {
       "sourceId": "observador",
       "sourceName": "Observador",
       "color": "#e8a84c",
-      "title": "ARTE corrigiu falha após incidente no Autenticação.gov",
-      "link": "https://observador.pt/2026/12/19/agencia-para-a-reforma-do-estado-corrige-falha-apos-incidente-de-seguranca-em-servico-de-autenticacao-nao-ha-provas-de-acessos-indevidos/",
-      "pubDate": "Sat, 19 Dec 2026 18:46:50 +0000",
-      "description": "A Agência para a Reforma Tecnológica do Estado revelou que corrigiu um incidente de segurança no serviço Autenticação.gov. Foi reportada uma tentativa de autenticação não autorizada na quinta-feira.",
-      "thumbnail": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:4089:2297:nowe:0:273/q:70/plain/https://s3.observador.pt/wp-content/uploads/2025/04/03170708/dventura-computador-2-scaled.jpg"
+      "title": "\"Temos em Viseu o maior supercomputador privado em Portugal\"",
+      "link": "https://observador.pt/especiais/visabeira-tem-em-viseu-o-supercomputador-com-maior-capacidade-de-computacao-do-setor-privado-em-portugal/",
+      "pubDate": "Sat, 19 Dec 2026 22:11:57 +0000",
+      "description": "A Visabeira tem um negócio diversificado e garante estar atenta à inteligência artificial. Em entrevista, Fernando Daniel Nunes, vice-presidente, garante que tem o maior supercomputador privado.",
+      "thumbnail": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:4096:2298:nowe:0:432/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/12/10174834/ilacerda-fernando-daniel-nunes-19-scaled.jpg"
     },
     {
       "sourceId": "observador",
       "sourceName": "Observador",
       "color": "#e8a84c",
-      "title": "18h. Operação Natal/Ano Novo: GNR regista 200 acidentes",
-      "link": "https://observador.pt/programas/noticiario/as-noticias-das-18h-2216/",
-      "pubDate": "Sat, 19 Dec 2026 18:14:16 +0000",
-      "description": "A GNR fez mais de 20 detenções por excesso de álcool no primeiro dia de operação. Ainda, o Livre admite chamar o ministro da Administração Interna ao Parlamento pela detenção de um jornalista.",
-      "thumbnail": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:770:433:nowe:0:0/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/06/15153459/770-podcast-noticiario.png"
-    },
-    {
-      "sourceId": "observador",
-      "sourceName": "Observador",
-      "color": "#e8a84c",
-      "title": "EUA preparam invasão. Líderes cubanos pedem salvo-condutos",
-      "link": "https://observador.pt/especiais/rufam-os-tambores-de-uma-invasao-a-cuba-membros-do-regime-ja-pedem-salvo-condutos-aos-eua/",
-      "pubDate": "Sat, 19 Dec 2026 18:13:20 +0000",
-      "description": "EUA tentam exílio da liderança cubana, mas preparam operação militar que pode ocorrer em breve. Pentágono pondera usar forças de operações especiais. Debilitado, regime promete responder \"com força\".",
-      "thumbnail": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:4000:2251:nowe:0:585/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/12/18182239/gettyimages-2212257147.jpg"
+      "title": "Reitor de Cambridge afastado por \"má conduta grave\"",
+      "link": "https://observador.pt/2026/12/19/ex-ministro-de-blair-e-reitor-de-cambridge-suspenso-de-funcoes-por-alegacoes-de-conduta-impropria-com-alunos/",
+      "pubDate": "Sat, 19 Dec 2026 22:06:30 +0000",
+      "description": "Chris Smith, de 75 anos e antigo ministro de Tony Blair, foi temporariamente afastado de funções em Cambridge após queixas de relações inapropriadas com estudantes. Nega qualquer falta de conduta.",
+      "thumbnail": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:4096:2303:nowe:0:214/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/12/19195917/gettyimages-2290374146-scaled.jpg"
     },
     {
       "sourceId": "rtp",
       "sourceName": "RTP Notícias",
       "color": "#e05252",
-      "title": "Proteção Civil regista 366 ocorrências relacionadas com mau tempo",
-      "link": "https://www.rtp.pt/noticias/pais/protecao-civil-regista-366-ocorrencias-relacionadas-com-mau-tempo_n1786791",
-      "pubDate": "Sat, 19 Dec 2026 19:28:03 +0000",
-      "description": "Das 366 ocorrências registadas desde a meia-noite, 173 estão relacionadas com quedas de árvores e 119 com quedas de estruturas.",
-      "thumbnail": "https://cdn-images.rtp.pt/icm/noticias/images/ea/ea3b08bd61a684d82da30ce8c3670b6f?w=350&amp;q=50&amp;rect=0,0,1499,822&amp;auto=format"
+      "title": "Paris Saint-Germain goleia Milizac e está nos 16 avos de final da Taça de França",
+      "link": "https://www.rtp.pt/noticias/futebol-internacional/paris-saint-germain-goleia-milizac-e-esta-nos-16-avos-de-final-da-taca-de-franca_d1786831",
+      "pubDate": "Sat, 19 Dec 2026 22:35:11 +0000",
+      "description": "O Paris Saint-Germain, recordista de conquistas, qualificou-se hoje para os 16 avos de final da Taça de França de futebol, ao golear fora o Saint-Pierre Milizac (6-0), do quinto escalão, num jogo disputado em Brest.",
+      "thumbnail": "https://cdn-images.rtp.pt/icm/noticias/images/61/61eebe703f3bab527f4d492bddeb8647.JPG?w=350&amp;q=50&amp;auto=format"
     },
     {
       "sourceId": "rtp",
       "sourceName": "RTP Notícias",
       "color": "#e05252",
-      "title": "19h Noite e madrugada com forte agitação marítima, é a previsão do IPMA",
-      "link": "https://www.rtp.pt/noticias/noticiario-antena1/19h-noite-e-madrugada-com-forte-agitacao-maritima-e-a-previsao-do-ipma_a1_1786792",
-      "pubDate": "Sat, 19 Dec 2026 19:18:02 +0000",
+      "title": "Greve dos maquinistas da CP cancela 333 comboios até às às sete da tarde",
+      "link": "https://www.rtp.pt/noticias/pais/greve-dos-maquinistas-da-cp-cancela-333-comboios-ate-as-as-sete-da-tarde_n1786804",
+      "pubDate": "Sat, 19 Dec 2026 22:33:53 +0000",
+      "description": "Segundo a CP, estava programado um total de 687 comboios até às 19:00 e foram realizados 354",
+      "thumbnail": "https://cdn-images.rtp.pt/icm/noticias/images/cb/cb01ca2ca4a39ccd33b96253a62fcef5?w=350&amp;q=50&amp;rect=0,12,1773,972&amp;auto=format"
+    },
+    {
+      "sourceId": "rtp",
+      "sourceName": "RTP Notícias",
+      "color": "#e05252",
+      "title": "22h Novas exigências salariais na PSP.",
+      "link": "https://www.rtp.pt/noticias/noticiario-antena1/22h-novas-exigencias-salariais-na-psp_a1_1786828",
+      "pubDate": "Sat, 19 Dec 2026 22:18:02 +0000",
       "description": "",
       "thumbnail": "https://cdn-images.rtp.pt/noticias/images/antena1_default.png?w=350&amp;q=50&amp;auto=format"
     },
@@ -75,91 +85,111 @@
       "sourceId": "rtp",
       "sourceName": "RTP Notícias",
       "color": "#e05252",
-      "title": "Presidente cubano promete \"inferno na terra\" a eventuais invasores da ilha",
-      "link": "https://www.rtp.pt/noticias/mundo/presidente-cubano-promete-inferno-na-terra-a-eventuais-invasores-da-ilha_n1786789",
-      "pubDate": "Sat, 19 Dec 2026 19:03:59 +0000",
-      "description": "Qualquer pessoa que ataque Cuba encontrará o &quot;inferno na terra&quot;, avisa o presidente Miguel Díaz-Canel.",
-      "thumbnail": "https://cdn-images.rtp.pt/icm/noticias/images/e6/e602f3e41b49e2a122db26c409d47b27?w=350&amp;q=50&amp;rect=0,125,1500,822&amp;auto=format"
+      "title": "Liga anuncia plano imediato e rigoroso de recuperação do relvado do estádio de Leiria",
+      "link": "https://www.rtp.pt/noticias/futebol-nacional/liga-anuncia-plano-imediato-e-rigoroso-de-recuperacao-do-relvado-do-estadio-de-leiria_d1786827",
+      "pubDate": "Sat, 19 Dec 2026 22:07:18 +0000",
+      "description": "A Liga de futebol anunciou hoje &quot;um plano imediato e rigoroso&quot; de recuperação do relvado do estádio de Leiria, que será palco da Taça da Liga, e adiou um jogo do segundo escalão previsto para terça-feira.",
+      "thumbnail": "https://cdn-images.rtp.pt/icm/noticias/images/80/80ae9994ba3a2891e1b41ec7843b751c.jpg?w=350&amp;q=50&amp;auto=format"
     },
     {
       "sourceId": "rtp",
       "sourceName": "RTP Notícias",
       "color": "#e05252",
-      "title": "Émeric Guerillot vence slalom gigante júnior da Marlene Cup, em Itália",
-      "link": "https://www.rtp.pt/noticias/outras-modalidades/emeric-guerillot-vence-slalom-gigante-junior-da-marlene-cup-em-italia_d1786790",
-      "pubDate": "Sat, 19 Dec 2026 19:01:20 +0000",
-      "description": "O esquiador português Émeric Guerillot venceu hoje o slalom gigante da Marlene Cup, na categoria júnior, disputado em Alpe di Siusi, Itália.",
-      "thumbnail": "https://cdn-images.rtp.pt/icm/noticias/images/9a/9a216e3c9723cc844317b3cd3f8fca5d.JPG?w=350&amp;q=50&amp;auto=format"
-    },
-    {
-      "sourceId": "rtp",
-      "sourceName": "RTP Notícias",
-      "color": "#e05252",
-      "title": "18h Previsão de forte agitação maritima com ondas que podem ter 18 metros, esta noite e madrugada",
-      "link": "https://www.rtp.pt/noticias/noticiario-antena1/18h-previsao-de-forte-agitacao-maritima-com-ondas-que-podem-ter-18-metros-esta-noite-e-madrugada_a1_1786787",
-      "pubDate": "Sat, 19 Dec 2026 18:23:05 +0000",
-      "description": "",
-      "thumbnail": "https://cdn-images.rtp.pt/noticias/images/antena1_default.png?w=350&amp;q=50&amp;auto=format"
+      "title": "Francisco Conceição marca para a Juventus e 'afunda' a Roma em Itália",
+      "link": "https://www.rtp.pt/noticias/futebol-internacional/francisco-conceicao-marca-para-a-juventus-e-afunda-a-roma-em-italia_d1786826",
+      "pubDate": "Sat, 19 Dec 2026 22:05:22 +0000",
+      "description": "Francisco Conceição marcou hoje para a Juventus no triunfo por 3-0 na visita à Roma, que, com a terceira derrota consecutiva, ficou mais longe da luta pelo título de futebol italiano, à 16.ª jornada.",
+      "thumbnail": "https://cdn-images.rtp.pt/icm/noticias/images/f2/f229dce2c1c93940b9f210c1c2b539f3.jpg?w=350&amp;q=50&amp;auto=format"
     },
     {
       "sourceId": "maisfutebol",
       "sourceName": "Maisfutebol",
       "color": "#4fc48a",
-      "title": "VÍDEO: Gakpo \"bisa\" e Liverpool regressa às vitórias na Liga inglesa",
-      "link": "https://maisfutebol.iol.pt/inglaterra/liverpool/video-gakpo-bisa-e-liverpool-regressa-as-vitorias-na-liga-inglesa",
-      "pubDate": "Sat, 19 Dec 2026 19:37:46 +0000",
-      "description": "Triunfo por 2-1 sobre o Tottenham deixa os reds (à condição) no terceiro lugar, a cinco pontos do líder Arsenal",
-      "thumbnail": "https://img.iol.pt/image/id/6b26d78cd34e442fdd39f8ae/250"
+      "title": "VÍDEO: PSG goleia equipa do quinto escalão... e faz guarda de honra no final do jogo",
+      "link": "https://maisfutebol.iol.pt/internacional/taca-de-franca/video-psg-goleia-equipa-do-quinto-escalao-e-faz-guarda-de-honra-no-final-do-jogo",
+      "pubDate": "Sat, 19 Dec 2026 22:38:03 +0000",
+      "description": "Formação parisiense teve um belo momento de fair play para com os jogadores do Milizac",
+      "thumbnail": "https://img.iol.pt/image/id/6b2706f3d34e442fdd39f8f8/250"
     },
     {
       "sourceId": "maisfutebol",
       "sourceName": "Maisfutebol",
       "color": "#4fc48a",
-      "title": "Alemanha: Dortmund escorrega e Leverkusen é o novo líder",
-      "link": "https://maisfutebol.iol.pt/internacional/alemanha/alemanha-dortmund-escorrega-e-leverkusen-e-o-novo-lider",
-      "pubDate": "Sat, 19 Dec 2026 19:36:49 +0000",
-      "description": "Equipa de Fábio Silva perde por 2-0 na visita ao Leipzig",
-      "thumbnail": "https://img.iol.pt/image/id/6b26dc2ed34e442fdd39f8b5/250"
+      "title": "VÍDEO: Cancelo marca golaço e festeja... com gesto de óculos",
+      "link": "https://maisfutebol.iol.pt/made-in/joao-cancelo/video-cancelo-marca-golaco-e-festeja-com-gesto-de-oculos",
+      "pubDate": "Sat, 19 Dec 2026 22:16:00 +0000",
+      "description": "Português ironiza com a expulsão na Taça do Rei",
+      "thumbnail": "https://img.iol.pt/image/id/6b2707afd34e08e17ee2e2c4/250"
     },
     {
       "sourceId": "maisfutebol",
       "sourceName": "Maisfutebol",
       "color": "#4fc48a",
-      "title": "VÍDEO: Galatasaray deixa-se empatar ao cair do pano após assistência lusa",
-      "link": "https://maisfutebol.iol.pt/made-in/turquia/video-galatasaray-deixa-se-empatar-ao-cair-do-pano-gracas-a-assistencia-lusa",
-      "pubDate": "Sat, 19 Dec 2026 19:19:00 +0000",
-      "description": "Nuno Lima em destaque na visita do Alanyaspor ao líder. Miguel Cardoso marca pelo Erzurumspor",
-      "thumbnail": "https://img.iol.pt/image/id/6b26d855d34e442fdd39f8b0/250"
+      "title": "VÍDEO: Raphinha bisa e Cancelo marca golaço em nova vitória do Barça",
+      "link": "https://maisfutebol.iol.pt/internacional/espanha/video-raphinha-bisa-e-cancelo-marca-golaco-em-nova-vitoria-do-barca",
+      "pubDate": "Sat, 19 Dec 2026 22:04:00 +0000",
+      "description": "Catalães batem Real Sociedad (3-0) e chegam aos 12 triunfos consecutivos",
+      "thumbnail": "https://img.iol.pt/image/id/6b26fe25d34e442fdd39f8f0/250"
     },
     {
       "sourceId": "maisfutebol",
       "sourceName": "Maisfutebol",
       "color": "#4fc48a",
-      "title": "Gabriel Medina conquista o quarto título mundial de surf e volta a fazer história",
-      "link": "https://maisfutebol.iol.pt/surf/gabriel-medina/gabriel-medina-conquista-o-quarto-titulo-mundial-de-surf-e-volta-a-fazer-historia",
-      "pubDate": "Sat, 19 Dec 2026 19:07:00 +0000",
-      "description": "Brasileiro junta o título de 2026 aos conquistados em 2014, 2018 e 2021, depois de um ano afastado do circuito devido a uma lesão",
-      "thumbnail": "https://img.iol.pt/image/id/6b26d58ad34e08e17ee2e277/250"
+      "title": "VÍDEO: Francisco Conceição marca na vitória da Juventus frente à Roma de Mora",
+      "link": "https://maisfutebol.iol.pt/internacional/italia/video-francisco-conceicao-marca-na-vitoria-da-juventus-frente-a-roma-de-mora",
+      "pubDate": "Sat, 19 Dec 2026 21:53:14 +0000",
+      "description": "Internacional português começou no banco",
+      "thumbnail": "https://img.iol.pt/image/id/6b26fc0bd34e08e17ee2e2b8/250"
     },
     {
       "sourceId": "maisfutebol",
       "sourceName": "Maisfutebol",
       "color": "#4fc48a",
-      "title": "De levar as mãos à cabeça: Baumgartner falha golo à boca da baliza",
-      "link": "https://maisfutebol.iol.pt/alemanha/leipzig/de-levar-as-maos-a-cabeca-baumgartner-falha-golo-a-boca-da-baliza",
-      "pubDate": "Sat, 19 Dec 2026 19:03:00 +0000",
-      "description": "Leipzig vencia por 1-0 e podia ter ampliado a vantagem no marcador, numa altura em que jogava em superioridade numérica",
-      "thumbnail": "https://img.iol.pt/image/id/6b26d5b4d34e08e17ee2e279/250"
+      "title": "Problema para Amorim: pilar da defesa não joga mais esta época",
+      "link": "https://maisfutebol.iol.pt/internacional/italia/problema-para-amorim-pilar-da-defesa-nao-joga-mais-esta-epoca",
+      "pubDate": "Sat, 19 Dec 2026 21:39:29 +0000",
+      "description": "Mario Gila saiu de maca contra o Como devido a uma lesão grave",
+      "thumbnail": "https://img.iol.pt/image/id/6b26c348d34e08e17ee2e256/250"
     },
     {
       "sourceId": "sapo",
       "sourceName": "SAPO",
       "color": "#9b7ee8",
-      "title": "Polícia detém 370 pessoas nos protestos em França",
-      "link": "https://sapo.pt/artigo/policia-detem-370-pessoas-nos-protestos-em-franca-6b26cfc21959d570a654bc5d",
-      "pubDate": "Sat, 19 Dec 2026 19:08:12 +0000",
-      "description": "As autoridades mobilizaram hoje 70 mil polícias para todo o país em resposta às convocações de novos protestos por causa do custo de vida e outras reivindicações.",
+      "title": "Presidente de Cuba ameaça com \"inferno na Terra\" a agressor",
+      "link": "https://sapo.pt/artigo/presidente-de-cuba-ameaca-com-inferno-na-terra-a-agressor-6b26e7f8b87d6f3c057eb4d4",
+      "pubDate": "Sat, 19 Dec 2026 21:28:38 +0000",
+      "description": "O Presidente cubano, Miguel Díaz-Canel, avisou que quem atacar Cuba encontrará \"o inferno na Terra\", um dia depois de Donald Trump, ter previsto uma mudança \"muito dramática\" na ilha até 2029.",
+      "thumbnail": "https://thumbs.web.sapo.io/?H=720&W=1280&crop=center&delay_optim=1&epic=V2%3AXuXE5SfKCNIKKi57WX4BaJBs8piJZ0FAM1D2CfwmW5FgdIdA4aGGFyjldykJeB1iJf31Tq9I1SlYBdlPfFrgI1bSjN7E0TgBQ5OO%2FbhdqjiLFYpgmLqUa1oe%2BG2TliBQ"
+    },
+    {
+      "sourceId": "sapo",
+      "sourceName": "SAPO",
+      "color": "#9b7ee8",
+      "title": "Protestos em França juntam 73 mil manifestantes em todo o país",
+      "link": "https://sapo.pt/artigo/protestos-em-franca-juntam-73-mil-manifestantes-em-todo-o-pais-6b26f1811959d570a6568ffc",
+      "pubDate": "Sat, 19 Dec 2026 21:27:02 +0000",
+      "description": "Cerca de 5500 pessoas concentraram-se na capital, Paris, onde a autarquia proibiu o percurso de manifestações pelo centro, permitindo apenas uma concentração na zona este da cidade, local para o qual nem os sindicatos nem os “coletes amarelos”...",
       "thumbnail": "https://thumbs.web.sapo.io/?H=630&W=1120&crop=center&delay_optim=1&epic=V2%3ASZRVu%2BIAh0dT4h1m%2BZjmuf9MjbQBMd77VWdrBMFuub6ytXT5zDmkDNRVh03bHVsNT3LuyOuoW0KzH29XL3tRLtZRM8zZ8gL0fXOTkqbqw%2BwzdSZoqwKjhSUj0grw%2FnnW"
+    },
+    {
+      "sourceId": "sapo",
+      "sourceName": "SAPO",
+      "color": "#9b7ee8",
+      "title": "Proteção Civil recebeu 366 ocorrências devido ao mau tempo",
+      "link": "https://sapo.pt/artigo/protecao-civil-recebeu-366-ocorrencias-devido-ao-mau-tempo-6b26df521959d570a655b206",
+      "pubDate": "Sat, 19 Dec 2026 21:27:02 +0000",
+      "description": "A Proteção Civil registou hoje, até às 18:00, 366 ocorrências relacionadas com o mau tempo no continente, na maioria quedas de árvores e de estruturas que ocorreram na região Norte do país.",
+      "thumbnail": "https://thumbs.web.sapo.io/?H=720&W=1280&crop=center&delay_optim=1&epic=V2%3AHEDMf0VTR4opUHmACRh88YWeH862Y%2F%2Fgmao69wx3SkuhuQLXHReUfje1thO062j%2BrJqe6%2BUxABK%2FvZ6V1ZPyoby5EHirYEwqlnl%2B3vAxHSZYlzMB4zz834szdtavWnYp"
+    },
+    {
+      "sourceId": "sapo",
+      "sourceName": "SAPO",
+      "color": "#9b7ee8",
+      "title": "Administração Trump reconhece imunidade judicial a Delcy Rodríguez enquanto ocupar cargo",
+      "link": "https://sapo.pt/artigo/administracao-trump-reconhece-imunidade-judicial-a-delcy-rodriguez-enquanto-ocupar-cargo-6b26dd155c76fca25f1e0668",
+      "pubDate": "Sat, 19 Dec 2026 21:27:02 +0000",
+      "description": "Esta decisão levou à rejeição das acusações contra Rodríguez num processo por tortura, rapto e outros crimes.",
+      "thumbnail": "https://thumbs.web.sapo.io/?H=630&W=1120&crop=center&delay_optim=1&epic=V2%3ADlRRg9txIb%2FYEfpa2HN%2BYuZjtqROdPpiEafhGNaoUG9vurZ%2BRl73ZOZFKasqBZ7rFqfT759knvn78YY8muPGvQk%2BIKutztTJew7iTGsQArFk5ZzGlwt543hmsxs%2FaGFf"
     },
     {
       "sourceId": "sapo",
@@ -172,84 +202,84 @@
       "thumbnail": "https://thumbs.web.sapo.io/?H=720&W=1280&crop=center&delay_optim=1&epic=V2%3A8uHdz%2BAXuysVbF8qPzlrdHxKa7%2BvljP2AiP9Z9kH9YHACaiVU%2B4uBaGK%2FmEgo4U0YxoypO8wt%2FE5hMyNRHdc7fiSNGjX6a5qb42l%2Fz2LfQAnY75tLQovQgrP63pFkiRl"
     },
     {
-      "sourceId": "sapo",
-      "sourceName": "SAPO",
-      "color": "#9b7ee8",
-      "title": "Interrompido serviço de alta velocidade entre Madrid e Andaluzia devido a incidente em Toledo",
-      "link": "https://executivedigest.sapo.pt/interrompido-servico-de-alta-velocidade-entre-madrid-e-andaluzia-devido-a-incidente-em-toledo/",
-      "pubDate": "Sat, 19 Dec 2026 19:08:12 +0000",
-      "description": "O serviço ferroviário de alta velocidade entre Madrid e Andaluzia foi hoje interrompido devido à falta de tensão na catenária perto de Toledo, provocada pelo vento, dois dias depois do restabelecimento da ligação após o acidente em Urda.",
-      "thumbnail": "https://thumbs.web.sapo.io/?H=630&W=1120&crop=center&delay_optim=1&epic=V2%3AebTEBUPkjSCge5HOz3igo3xGHbYhYRJrcYfsR5h0A0tEluVODtttuUW0Y9EzE7UxK%2BmZX8vpz41I2KRJueJGqKhEyZGmbq1EdAd9jw5Oi96mHvreCK0EB425AFIsX5M%2B"
-    },
-    {
-      "sourceId": "sapo",
-      "sourceName": "SAPO",
-      "color": "#9b7ee8",
-      "title": "“Começamos mal, vários mortos, vários feridos\". Ministro apela à responsabilidade dos condutores no Natal",
-      "link": "https://sapo.pt/artigo/comecamos-mal-varios-mortos-varios-feridos-ministro-apela-a-responsabilidade-dos-condutores-no-natal-6b26be15c9c3a01867266ef1",
-      "pubDate": "Sat, 19 Dec 2026 19:08:12 +0000",
-      "description": "Luís Neves apontou balanço do primeiro dia das operações de segurança rodoviária na época festiva da GNR e PSP, com 471 acidentes, oito feridos graves e quatro mortos.",
-      "thumbnail": "https://thumbs.web.sapo.io/?H=675&W=1200&crop=center&delay_optim=1&epic=V2%3AEdc6z1W%2BnW363mHf4je5xKoX%2Fscj49FQKIhAB7JaPyVBP8QZJl%2FfC8eqi6%2Bj4FoE%2FQhMBs7nRrN7J80na0xN9gAYbrVcuCLdvKlHKMrLCGahUUdAyBJ69hbxItPgTRHp"
-    },
-    {
-      "sourceId": "sapo",
-      "sourceName": "SAPO",
-      "color": "#9b7ee8",
-      "title": "Seguro pede esclarecimentos sobre detenção de repórter da CMTV. \"Borrão negro na democracia\", diz sindicato",
-      "link": "https://sapo.pt/artigo/seguro-pede-esclarecimentos-sobre-detencao-de-reporter-da-cmtv-borrao-negro-na-democracia-diz-sindicato-6b26a9c61959d570a65232ba",
-      "pubDate": "Sat, 19 Dec 2026 16:05:35 +0000",
-      "description": "Repórter de imagem foi algemado em Cascais durante a cobertura de um assalto e constituído arguido por desobediência. CCPJ considera que a atuação policial configura \"abuso de poder\".",
-      "thumbnail": "https://thumbs.web.sapo.io/?H=675&W=1200&crop=center&delay_optim=1&epic=V2%3Ad%2FnndfYe7ORaY1gqTfxWx19FjC6kIaPajKb5r6XeC2Zyu0brJeFr2F5L4nP%2FdtnPPunRDStYl7YzTq5s1bSWrRwLsRGoe52NIX4sz02h7u1PtHv2VAX2h7tNrHsy4oMe"
+      "sourceId": "nam",
+      "sourceName": "Notícias ao Minuto",
+      "color": "#e07a5f",
+      "title": "Arouca empata 1-1 com Casa Pia e desce ao sexto lugar da I Liga",
+      "link": "https://www.noticiasaominuto.com/desporto/3102551/arouca-empata-1-1-com-casa-pia-e-desce-ao-sexto-lugar-da-i-liga#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+      "pubDate": "2026-12-19 22:40:57",
+      "description": "",
+      "thumbnail": "https://media-manager.noticiasaominuto.com/640/naom_6b2708040dc38.webp"
     },
     {
       "sourceId": "nam",
       "sourceName": "Notícias ao Minuto",
       "color": "#e07a5f",
-      "title": "Governo transferiu gestão de 115 imóveis do Estado para municípios",
-      "link": "https://www.noticiasaominuto.com/pais/3102502/governo-transferiu-gestao-de-115-imoveis-do-estado-para-municipios-desde-2024#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
-      "pubDate": "2026-12-19 19:38:26",
+      "title": "EM DIRETO: Gil Vicente vence em Alverca e Casa Pia empata em Arouca",
+      "link": "https://www.noticiasaominuto.com/desporto/3102429/em-direto-alverca-gil-vicente-e-arouca-casa-pia-abrem-15-jornada#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+      "pubDate": "2026-12-19 22:30:13",
       "description": "",
-      "thumbnail": "https://media-manager.noticiasaominuto.com/640/naom_6704fbdd547f2.webp"
+      "thumbnail": "https://media-manager.noticiasaominuto.com/640/naom_6b2706c6dd04c.webp?crop_params=eyJsYW5kc2NhcGUiOnsiY3JvcFdpZHRoIjoxMDc3LCJjcm9wSGVpZ2h0Ijo2MDYsImNyb3BYIjowLCJjcm9wWSI6MH0sInBvcnRyYWl0Ijp7ImNyb3BXaWR0aCI6Mzk3LCJjcm9wSGVpZ2h0Ijo3MDYsImNyb3BYIjo1MDYsImNyb3BZIjowfX0="
     },
     {
       "sourceId": "nam",
       "sourceName": "Notícias ao Minuto",
       "color": "#e07a5f",
-      "title": "Liverpool rompe série negativa, bate Tottenham e sobe ao pódio à condição",
-      "link": "https://www.noticiasaominuto.com/desporto/3102500/liverpool-vence-tottenham-e-entra-provisoriamente-no-podio-da-liga-inglesa#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
-      "pubDate": "2026-12-19 19:34:23",
+      "title": "O golo de Francisco Conceição que fechou o triunfo da Juventus em Roma",
+      "link": "https://www.noticiasaominuto.com/desporto/3102539/o-golo-de-francisco-conceicao-que-fechou-o-triunfo-da-juventus-em-roma#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+      "pubDate": "2026-12-19 22:29:10",
       "description": "",
-      "thumbnail": "https://media-manager.noticiasaominuto.com/640/naom_6b26dc236b832.webp"
+      "thumbnail": "https://media-manager.noticiasaominuto.com/640/naom_6b270527cda33.webp"
     },
     {
       "sourceId": "nam",
       "sourceName": "Notícias ao Minuto",
       "color": "#e07a5f",
-      "title": "EUA reconhecem imunidade de Delcy Rodríguez enquanto ocupar cargo",
-      "link": "https://www.noticiasaominuto.com/mundo/3102494/venezuela-eua-reconhecem-imunidade-de-delcy-rodriguez-enquanto-ocupar-cargo#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
-      "pubDate": "2026-12-19 19:18:19",
+      "title": "Seis polícias feridos em confrontos com apoiantes de Netanyahu em Telavive",
+      "link": "https://www.noticiasaominuto.com/mundo/3102544/seis-policias-feridos-em-confrontos-com-apoiantes-de-benjamin-netanyahu-em-telavive#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+      "pubDate": "2026-12-19 22:24:53",
       "description": "",
-      "thumbnail": "https://media-manager.noticiasaominuto.com/640/naom_6975b775da664.webp"
+      "thumbnail": "https://media-manager.noticiasaominuto.com/640/naom_6b2701897df7b.webp?crop_params=eyJsYW5kc2NhcGUiOnsiY3JvcFdpZHRoIjoyNDY3LCJjcm9wSGVpZ2h0IjoxMzg4LCJjcm9wWCI6NDUsImNyb3BZIjo5Nn19"
     },
     {
       "sourceId": "nam",
       "sourceName": "Notícias ao Minuto",
       "color": "#e07a5f",
-      "title": "Ex-FC Porto aponta à seleção: \"Estou preparado para trabalhar com Jesus\"",
-      "link": "https://www.noticiasaominuto.com/desporto/3102470/ex-fc-porto-aponta-a-selecao-estou-preparado-para-trabalhar-com-jesus#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
-      "pubDate": "2026-12-19 19:18:02",
+      "title": "Paris Saint-Germain goleia Milizac e está nos 16 avos de final da Taça",
+      "link": "https://www.noticiasaominuto.com/desporto/3102542/paris-saint-germain-goleia-milizac-e-esta-nos-16-avos-de-final-da-taca#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+      "pubDate": "2026-12-19 22:23:33",
       "description": "",
-      "thumbnail": "https://media-manager.noticiasaominuto.com/640/naom_6af73cccc2bed.webp?crop_params=eyJsYW5kc2NhcGUiOnsiY3JvcFdpZHRoIjoyNTYxLCJjcm9wSGVpZ2h0IjoxNDQxLCJjcm9wWCI6LTEsImNyb3BZIjoxMzB9fQ=="
+      "thumbnail": "https://media-manager.noticiasaominuto.com/640/naom_6b2703c403429.webp"
     },
     {
-      "sourceId": "nam",
-      "sourceName": "Notícias ao Minuto",
-      "color": "#e07a5f",
-      "title": "Nove pessoas morreram no Saná após ataques atribuídos à Arábia Saudita",
-      "link": "https://www.noticiasaominuto.com/mundo/3102492/iemen-sobe-para-nove-numero-de-mortos-em-bombardeamentos-atribuidos-a-arabia-saudita-em-sana#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
-      "pubDate": "2026-12-19 19:17:36",
-      "description": "",
-      "thumbnail": "https://media-manager.noticiasaominuto.com/640/naom_60437bf338af7.webp"
+      "sourceId": "pplware",
+      "sourceName": "Pplware",
+      "color": "#5bc4d4",
+      "title": "Apple prepara quatro iPhone Pro para 2027 com dois designs distintos",
+      "link": "https://pplware.sapo.pt/apple/apple-quatro-iphone-pro-2027-dois-designs/",
+      "pubDate": "Sat, 19 Dec 2026 22:30:00 +0000",
+      "description": "Em 2027, o iPhone celebra 20 anos de existência e a Apple parece determinada a assinalar a data com uma profunda reformulação da sua oferta. As mais recentes informações apontam para o lançamento de quatro modelos iPhone Pro, divididos entre dois conceitos de design completamente distintos. Apple po",
+      "thumbnail": ""
+    },
+    {
+      "sourceId": "pplware",
+      "sourceName": "Pplware",
+      "color": "#5bc4d4",
+      "title": "Autenticação.gov: ARTE corrigiu falha após autenticação não autorizada",
+      "link": "https://pplware.sapo.pt/informacao/autenticacao-gov-arte-corrigiu-falha-apos-autenticacao-nao-autorizada/",
+      "pubDate": "Sat, 19 Dec 2026 21:15:00 +0000",
+      "description": "A Agência para a Reforma Tecnológica do Estado (ARTE) identificou e corrigiu um incidente de segurança no serviço Autenticação.gov, na sequência do reporte, por um utilizador, de uma autenticação não autorizada. Segundo a comunicação da ARTE, o serviço esteve sempre disponível e pode continuar a ser",
+      "thumbnail": ""
+    },
+    {
+      "sourceId": "pplware",
+      "sourceName": "Pplware",
+      "color": "#5bc4d4",
+      "title": "Afinal, triturar papel já não basta: GPT-6.3 Astra reconstruiu 182 documentos de Epstein",
+      "link": "https://pplware.sapo.pt/inteligencia-artificial/gpt-6-3-astra-reconstruiu-182-documentos-triturados-epstein/",
+      "pubDate": "Sat, 19 Dec 2026 20:30:00 +0000",
+      "description": "A ideia de que um documento triturado está destruído para sempre acabou de cair por terra. O novo modelo de Inteligência Artificial da OpenAI, o GPT-6.3 Astra, conseguiu reconstruir papéis que estavam reduzidos a milhares de pedaços, uma tarefa onde até os especialistas do FBI tinham ficado a meio. ",
+      "thumbnail": ""
     },
     {
       "sourceId": "pplware",
@@ -269,36 +299,6 @@
       "link": "https://pplware.sapo.pt/jogos/scream-operator-haunted-house-manager-ja-tem-data-de-lancamento/",
       "pubDate": "Sat, 19 Dec 2026 19:00:51 +0000",
       "description": "Gerir uma casa assombrada pode parecer divertido, mas será que é assim tão fácil manter os visitantes aterrorizados e, ao mesmo tempo, garantir que tudo funciona como deve ser? É precisamente esse o desafio de Scream Operator: Haunted House Manager, que acaba de confirmar a sua chegada ao Steam para",
-      "thumbnail": ""
-    },
-    {
-      "sourceId": "pplware",
-      "sourceName": "Pplware",
-      "color": "#5bc4d4",
-      "title": "Bateria de um elétrico usado? A idade pesa mais do que os quilómetros",
-      "link": "https://pplware.sapo.pt/motores/bateria-eletrico-usado-idade-quilometros/",
-      "pubDate": "Sat, 19 Dec 2026 18:30:00 +0000",
-      "description": "Na hora de comprar um carro usado, o conta-quilómetros costuma ser o primeiro sítio para onde olhamos. Mas, se a preocupação é a bateria, vale a pena olhar também para o ano da matrícula. Uma análise a mais de 8.000 testes de baterias concluiu que a idade do carro tem uma relação mais forte com [&#8",
-      "thumbnail": ""
-    },
-    {
-      "sourceId": "pplware",
-      "sourceName": "Pplware",
-      "color": "#5bc4d4",
-      "title": "NVIDIA cria tecnologia que acelera a IA até 3 vezes sem exigir tanta memória",
-      "link": "https://pplware.sapo.pt/informacao/nvidia-solospec-inteligencia-artificial-menos-memoria/",
-      "pubDate": "Sat, 19 Dec 2026 18:00:00 +0000",
-      "description": "Já reparou que, à medida que a inteligência artificial evolui, os computadores precisam de cada vez mais memória e de processadores mais potentes? Esta corrida ao hardware tem contribuído para o aumento dos preços dos componentes informáticos. Mas e se fosse possível tornar a IA três vezes mais rápi",
-      "thumbnail": "https://pplware.sapo.pt/wp-content/uploads/2026/12/NVIDIA_SoloSpec.mp4"
-    },
-    {
-      "sourceId": "pplware",
-      "sourceName": "Pplware",
-      "color": "#5bc4d4",
-      "title": "iServices sobe 224 posições no ranking das maiores empresas portuguesas",
-      "link": "https://pplware.sapo.pt/informacao/iservices-sobe-224-posicoes-no-ranking-das-maiores-empresas-portuguesas/",
-      "pubDate": "Sat, 19 Dec 2026 17:00:00 +0000",
-      "description": "A empresa portuguesa iServices está agora entre as 600 maiores empresas nacionais. Com um crescimento de 39,3% no volume de negócios e de 132% nas exportações, a marca continua também a reforçar a sua presença na Europa, onde abriu 43 novas lojas durante 2026. A iServices alcançou o 582.º lugar no r",
       "thumbnail": ""
     },
     {
