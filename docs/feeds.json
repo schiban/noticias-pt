@@ -1,83 +1,63 @@
 {
-  "updated": "2026-12-25T20:28:18.516932+00:00",
+  "updated": "2026-12-26T00:26:13.913156+00:00",
   "articles": [
     {
       "sourceId": "observador",
       "sourceName": "Observador",
       "color": "#e8a84c",
-      "title": "As notícias das 20h",
-      "link": "https://observador.pt/programas/noticiario/as-noticias-das-20h-2118/",
-      "pubDate": "Fri, 25 Dec 2026 20:11:15 +0000",
-      "description": "As notícias na Rádio Observador. Aconteça o que acontecer.",
-      "thumbnail": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:770:433:nowe:0:0/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/06/15153459/770-podcast-noticiario.png"
+      "title": "O poder que não aguenta um piropo",
+      "link": "https://observador.pt/opiniao/o-poder-que-nao-aguenta-um-piropo/",
+      "pubDate": "Sat, 26 Dec 2026 00:24:59 +0000",
+      "description": "Resta, no continente, um punhado de lugares ciosos do conforto emocional das Suas Excelências. Portugal é um deles.",
+      "thumbnail": "https://wm.observador.pt/wm-op/wide-circle/https%3A%2F%2Fbordalo.observador.pt%2Fv2%2Frs%3Afill%3A303%3A303%2Fc%3A1406%3A1406%3Anowe%3A855%3A177%2Fq%3A100%2Ff%3Apng%2Fplain%2Fhttps%3A%2F%2Fs3.observador.pt%2Fwp-content%2Fuploads%2F2026%2F10%2F07163607%2Figor-martins-albertogoncalves-07-001.jpg"
     },
     {
       "sourceId": "observador",
       "sourceName": "Observador",
       "color": "#e8a84c",
-      "title": "Enxurrada de lama e pedras no Peru provoca 73 mortos",
-      "link": "https://observador.pt/2026/12/25/sobe-para-73-numero-de-mortos-em-enxurrada-de-lama-e-pedras-no-peru/",
-      "pubDate": "Fri, 25 Dec 2026 20:09:33 +0000",
-      "description": "O número de mortos devido a uma enxurrada de lama e pedras no sul do Peru subiu para 73. Autoridades locais pedem ajuda ao Estado para ajudar feridos e procurar desaparecidos.",
-      "thumbnail": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:2000:1124:nowe:0:104/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/12/25195259/48321132.jpg"
+      "title": "A vida em pequeno",
+      "link": "https://observador.pt/opiniao/a-vida-em-pequeno/",
+      "pubDate": "Sat, 26 Dec 2026 00:20:52 +0000",
+      "description": "A preparação para a vida das pessoas crescidas passa caracteristicamente pela familiarização dos não-crescidos com réplicas do que se imagina ser o tamanho certo das coisas.",
+      "thumbnail": "https://wm.observador.pt/wm-op/wide-circle/https%3A%2F%2Fbordalo.observador.pt%2Fv2%2Frs%3Afill%3A303%3A303%2Fc%3A2313%3A2313%3Anowe%3A872%3A15%2Fq%3A100%2Ff%3Apng%2Fplain%2Fhttps%3A%2F%2Fs3.observador.pt%2Fwp-content%2Fuploads%2F2026%2F04%2F23151127%2Fjporfirio-retratos-redacao-2026-01-67-scaled.jpg"
     },
     {
       "sourceId": "observador",
       "sourceName": "Observador",
       "color": "#e8a84c",
-      "title": "Restrições aos chips. China alerta para caos económico",
-      "link": "https://observador.pt/2026/12/25/china-alerta-para-caos-nas-cadeias-de-abastecimento-mundiais-caso-os-eua-restrinjam-acesso-a-chips-de-ia/",
-      "pubDate": "Fri, 25 Dec 2026 19:19:13 +0000",
-      "description": "Donald Trump anunciou que vai assinar nova legislação que limita a exportação e combate o desvio de chips de IA. A China avisa que decisão vai \"prejudica gravemente a ordem económica e comercial\".",
-      "thumbnail": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:1792:1007:nowe:0:96/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/12/17030723/48302716.jpg"
+      "title": "A Arte de nos estupidificarmos. E um Santo Natal!",
+      "link": "https://observador.pt/opiniao/a-arte-de-nos-estupidificarmos-e-um-santo-natal/",
+      "pubDate": "Sat, 26 Dec 2026 00:19:26 +0000",
+      "description": "Confundes a qualidade daquilo que produzes com a qualidade daquilo em que te estás a tornar.",
+      "thumbnail": "https://wm.observador.pt/wm-op/wide-circle/https%3A%2F%2Fbordalo.observador.pt%2Fv2%2Frs%3Afill%3A303%3A303%2Fc%3A467%3A467%3Anowe%3A0%3A0%2Fq%3A100%2Ff%3Apng%2Fplain%2Fhttps%3A%2F%2Fs3.observador.pt%2Fwp-content%2Fuploads%2F2020%2F09%2F03193914%2Fc7b045e4-009c-4c7f-95c6-97fa325af157-1_467x467_acf_cropped.jpg"
     },
     {
       "sourceId": "observador",
       "sourceName": "Observador",
       "color": "#e8a84c",
-      "title": "19h. Buscas pelo jovem no mar da Póvoa de Varzim cessadas",
-      "link": "https://observador.pt/programas/noticiario/as-noticias-das-19h-2258/",
-      "pubDate": "Fri, 25 Dec 2026 19:12:57 +0000",
-      "description": "As buscas pelo jovem na Póvoa do Varzim foram interrompidas até amanhã de manhã. E ainda, Donaldo Trump diz que os Estados Unidos vão ajudar a Ucrânia com misseis Patriot.",
-      "thumbnail": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:770:433:nowe:0:0/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/06/15153459/770-podcast-noticiario.png"
+      "title": "Leão XIV — razões para uma visita",
+      "link": "https://observador.pt/opiniao/leao-xiv-razoes-para-uma-visita/",
+      "pubDate": "Sat, 26 Dec 2026 00:15:14 +0000",
+      "description": "É curioso que, numa altura em que se acompanha com tanto orgulho a carreira internacional do pastel de nata, a de Nossa Senhora de Fátima nos passe sistematicamente ao lado.",
+      "thumbnail": "https://wm.observador.pt/wm-op/wide-circle/https%3A%2F%2Fbordalo.observador.pt%2Fv2%2Frs%3Afill%3A303%3A303%2Fc%3A2560%3A2560%3Anowe%3A0%3A0%2Fq%3A100%2Ff%3Apng%2Fplain%2Fhttps%3A%2F%2Fs3.observador.pt%2Fwp-content%2Fuploads%2F2026%2F12%2F18214607%2FDr-Camacho-002-scaled.jpg"
     },
     {
       "sourceId": "observador",
       "sourceName": "Observador",
       "color": "#e8a84c",
-      "title": "As notícias das 18h",
-      "link": "https://observador.pt/programas/noticiario/as-noticias-das-18h-2222/",
-      "pubDate": "Fri, 25 Dec 2026 18:09:04 +0000",
-      "description": "As notícias na Rádio Observador. Aconteça o que acontecer.",
-      "thumbnail": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:770:433:nowe:0:0/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/06/15153459/770-podcast-noticiario.png"
+      "title": "Natal e a luz do corredor",
+      "link": "https://observador.pt/opiniao/natal-e-a-luz-do-corredor/",
+      "pubDate": "Sat, 26 Dec 2026 00:13:58 +0000",
+      "description": "Carolina passa a última ronda. Não diz feliz Natal; olha para cada um de nós e diz até amanhã, e nunca duas palavras me pareceram tão carregadas de promessa.",
+      "thumbnail": "https://wm.observador.pt/wm-op/wide-circle/https%3A%2F%2Fbordalo.observador.pt%2Fv2%2Frs%3Afill%3A303%3A303%2Fc%3A467%3A467%3Anowe%3A31%3A0%2Fq%3A100%2Ff%3Apng%2Fplain%2Fhttps%3A%2F%2Fs3.observador.pt%2Fwp-content%2Fuploads%2F2026%2F04%2F10190708%2Fwhatsapp-image-2026-04-10-at-171422.jpg"
     },
     {
       "sourceId": "rtp",
       "sourceName": "RTP Notícias",
       "color": "#e05252",
-      "title": "Época de gripe atrasada devido a temperaturas mais altas que o habitual",
-      "link": "https://www.rtp.pt/noticias/pais/epoca-de-gripe-atrasada-devido-a-temperaturas-mais-altas-que-o-habitual_v1787754",
-      "pubDate": "Fri, 25 Dec 2026 20:18:49 +0000",
-      "description": "Os casos de gripe estão a crescer em Portugal. Os especialistas esperam que nas próximas semanas suba o numero de casos ainda mais por causa das festas. A época de gripe não deverá ser tão severa este ano.",
-      "thumbnail": "https://cdn-images.rtp.pt/icm/images/e8/e819cc23fced8aa70fd1e8ac55820ac0_N.jpg?"
-    },
-    {
-      "sourceId": "rtp",
-      "sourceName": "RTP Notícias",
-      "color": "#e05252",
-      "title": "Operações de Natal. Subiu para 9 o número de mortes nas estradas",
-      "link": "https://www.rtp.pt/noticias/pais/operacoes-de-natal-subiu-para-9-o-numero-de-mortes-nas-estradas_v1787753",
-      "pubDate": "Fri, 25 Dec 2026 20:09:49 +0000",
-      "description": "Já morreram nove pessoas nas estradas portuguesas durante as operações de Natal da GNR e da PSP.",
-      "thumbnail": "https://cdn-images.rtp.pt/icm/images/da/da99c7b6e440c7b81888245a7daae1c6_N.jpg?"
-    },
-    {
-      "sourceId": "rtp",
-      "sourceName": "RTP Notícias",
-      "color": "#e05252",
-      "title": "19h Póvoa de Varzim: ao nascer do dia serão retomadas as buscas pelo jovem desaparecido no mar",
-      "link": "https://www.rtp.pt/noticias/noticiario-antena1/19h-povoa-de-varzim-ao-nascer-do-dia-serao-retomadas-as-buscas-pelo-jovem-desaparecido-no-mar_a1_1787751",
-      "pubDate": "Fri, 25 Dec 2026 19:43:02 +0000",
+      "title": "23h PM diz perceber as dificuldades dos portugueses devido ao aumento do custo de vida",
+      "link": "https://www.rtp.pt/noticias/noticiario-antena1/23h-pm-diz-perceber-as-dificuldades-dos-portugueses-devido-ao-aumento-do-custo-de-vida_a1_1787774",
+      "pubDate": "Fri, 25 Dec 2026 23:33:02 +0000",
       "description": "",
       "thumbnail": "https://cdn-images.rtp.pt/noticias/images/antena1_default.png?w=350&amp;q=50&amp;auto=format"
     },
@@ -85,21 +65,81 @@
       "sourceId": "rtp",
       "sourceName": "RTP Notícias",
       "color": "#e05252",
-      "title": "Emiliano Buendía renova com Aston Villa até 2029",
-      "link": "https://www.rtp.pt/noticias/futebol-internacional/emiliano-buendia-renova-com-aston-villa-ate-2029_d1787750",
-      "pubDate": "Fri, 25 Dec 2026 19:23:08 +0000",
-      "description": "O futebolista internacional argentino Emiliano Buendía renovou contrato com o Aston Villa por mais duas épocas, até 2029, anunciou hoje o sétimo classificado da Liga inglesa, no dia em que o médio ofensivo completa 30 anos.",
-      "thumbnail": "https://cdn-images.rtp.pt/icm/noticias/images/3f/3f623e810f3d52551a3957a27505c034.JPG?w=350&amp;q=50&amp;auto=format"
+      "title": "Nova violação. Avião militar russo suspeito de sobrevoar espaço aéreo da Finlândia no Natal",
+      "link": "https://www.rtp.pt/noticias/mundo/nova-violacao-aviao-militar-russo-suspeito-de-sobrevoar-espaco-aereo-da-finlandia-no-natal_n1787767",
+      "pubDate": "Fri, 25 Dec 2026 22:56:26 +0000",
+      "description": "Um avião militar russo é suspeito de ter violado hoje à noite o espaço aéreo da Finlândia, ao largo de Porvoo, no mar Báltico, anunciou o Ministério da Defesa daquele país nórdico, em comunicado.",
+      "thumbnail": "https://cdn-images.rtp.pt/icm/noticias/images/b8/b846ce5216dc040251f95ca1b2fb784c?w=350&amp;q=50&amp;rect=0,168,1200,658&amp;auto=format"
     },
     {
       "sourceId": "rtp",
       "sourceName": "RTP Notícias",
       "color": "#e05252",
-      "title": "18h Foram suspensas as buscas numa praia da Póvoa de Varzim",
-      "link": "https://www.rtp.pt/noticias/noticiario-antena1/18h-foram-suspensas-as-buscas-numa-praia-da-povoa-de-varzim_a1_1787749",
-      "pubDate": "Fri, 25 Dec 2026 19:00:04 +0000",
+      "title": "Explosões e alerta de mísseis em Kiev pouco depois do fim da trégua de Natal",
+      "link": "https://www.rtp.pt/noticias/guerra-na-ucrania/explosoes-e-alerta-de-misseis-em-kiev-pouco-depois-do-fim-da-tregua-de-natal_n1787766",
+      "pubDate": "Fri, 25 Dec 2026 22:49:08 +0000",
+      "description": "Explosões foram ouvidas esta noite em Kiev após um alerta de mísseis russos, constataram os jornalistas da France-Presse na capital ucraniana, pouco mais de uma hora depois do fim do cessar-fogo de Natal entre a Rússia e a Ucrânia.",
+      "thumbnail": "https://cdn-images.rtp.pt/noticias/images/default_rtpnoticias.png?w=350&amp;q=50&amp;auto=format"
+    },
+    {
+      "sourceId": "rtp",
+      "sourceName": "RTP Notícias",
+      "color": "#e05252",
+      "title": "22h Fim da trégua na Ucrânia após 48 horas",
+      "link": "https://www.rtp.pt/noticias/noticiario-antena1/22h-fim-da-tregua-na-ucrania-apos-48-horas_a1_1787765",
+      "pubDate": "Fri, 25 Dec 2026 22:30:05 +0000",
       "description": "",
       "thumbnail": "https://cdn-images.rtp.pt/noticias/images/antena1_default.png?w=350&amp;q=50&amp;auto=format"
+    },
+    {
+      "sourceId": "rtp",
+      "sourceName": "RTP Notícias",
+      "color": "#e05252",
+      "title": "Partidos reagem a mensagem de Natal de primeiro-ministro",
+      "link": "https://www.rtp.pt/noticias/politica/partidos-reagem-a-mensagem-de-natal-de-primeiro-ministro_v1787764",
+      "pubDate": "Fri, 25 Dec 2026 22:22:48 +0000",
+      "description": "Os partidos da oposição já começaram a reagir à mensagem de Natal do primeiro-ministro.",
+      "thumbnail": "https://cdn-images.rtp.pt/icm/images/8c/8c98cf739cc15575b34376dd8e008115_N.jpg?"
+    },
+    {
+      "sourceId": "maisfutebol",
+      "sourceName": "Maisfutebol",
+      "color": "#4fc48a",
+      "title": "VÍDEO: Neemias em grande no \"amasso\" dos Celtics aos Miami Heat",
+      "link": "https://maisfutebol.iol.pt/nba/neemias-queta/video-neemias-em-grande-no-amasso-dos-celtics-aos-miami-heat",
+      "pubDate": "Fri, 25 Dec 2026 22:06:00 +0000",
+      "description": "Poste português roçou o duplo-duplo no mítico dia de Natal",
+      "thumbnail": "https://img.iol.pt/image/id/6b2ce55bd34e442fdd39fe51/250"
+    },
+    {
+      "sourceId": "maisfutebol",
+      "sourceName": "Maisfutebol",
+      "color": "#4fc48a",
+      "title": "Doncic gasta milhares de dólares para presentear funcionários dos Lakers",
+      "link": "https://maisfutebol.iol.pt/incrivel/luka-doncic/doncic-gasta-milhares-de-dolares-para-presentear-funcionarios-dos-lakers",
+      "pubDate": "Fri, 25 Dec 2026 21:42:14 +0000",
+      "description": "Estrela da NBA ofereceu 100 dólares a cada um dos 1700 trabalhadores da instituição",
+      "thumbnail": "https://img.iol.pt/image/id/69bd0538d34e28842c81f804/250"
+    },
+    {
+      "sourceId": "maisfutebol",
+      "sourceName": "Maisfutebol",
+      "color": "#4fc48a",
+      "title": "Euromilhões: a chave vencedora do sorteio desta sexta-feira",
+      "link": "https://maisfutebol.iol.pt/euromilhoes/jackpot/euromilhoes-a-chave-vencedora-do-sorteio-desta-sexta-feira-179823482",
+      "pubDate": "Fri, 25 Dec 2026 21:40:29 +0000",
+      "description": "Em jogo está um primeiro prémio de 54 milhões de euros",
+      "thumbnail": "https://img.iol.pt/image/id/627570b70cf2ea367d3a5627/250"
+    },
+    {
+      "sourceId": "maisfutebol",
+      "sourceName": "Maisfutebol",
+      "color": "#4fc48a",
+      "title": "VÍDEO: Olise e Camavinga passam Natal… num jogo de NBA",
+      "link": "https://maisfutebol.iol.pt/internacional/michael-olise/video-olise-e-camavinga-passam-natal-num-jogo-de-nba",
+      "pubDate": "Fri, 25 Dec 2026 20:51:00 +0000",
+      "description": "Internacionais franceses viajaram para Nova Iorque para ver o compatriota Wembanyama",
+      "thumbnail": "https://img.iol.pt/image/id/6b2ed4a7d34e08e17ee2e8f4/250"
     },
     {
       "sourceId": "maisfutebol",
@@ -112,44 +152,14 @@
       "thumbnail": "https://img.iol.pt/image/id/6b2ec6edd34e08e17ee2e8ea/250"
     },
     {
-      "sourceId": "maisfutebol",
-      "sourceName": "Maisfutebol",
-      "color": "#4fc48a",
-      "title": "VÍDEO: Abel Ferreira troca o futebol pelas quatro rodas de um kart",
-      "link": "https://maisfutebol.iol.pt/abel-ferreira/kartcross/video-abel-ferreira-troca-o-futebol-pelas-quatro-rodas-de-um-kart",
-      "pubDate": "Fri, 25 Dec 2026 19:47:50 +0000",
-      "description": "Técnico do Palmeiras aproveita férias em Portugal para pilotar o seu kart cross no Circuito Internacional de Lousada",
-      "thumbnail": "https://img.iol.pt/image/id/6b2ec648d34e442fdd39ff27/250"
-    },
-    {
-      "sourceId": "maisfutebol",
-      "sourceName": "Maisfutebol",
-      "color": "#4fc48a",
-      "title": "Raphinha e o recorde de golos de Messi: \"Se continuar assim, não é uma loucura\"",
-      "link": "https://maisfutebol.iol.pt/espanha/barcelona/raphinha-e-o-recorde-de-golos-de-messi-se-continuar-assim-nao-e-uma-loucura",
-      "pubDate": "Fri, 25 Dec 2026 19:09:11 +0000",
-      "description": "Internacional brasileiro considera difícil atingir a marca de 50 golos conseguida por Messi em 2011/12, apenas ao nível de \"alguns\"",
-      "thumbnail": "https://img.iol.pt/image/id/6ac8dec0d34e9a786e75b8a0/250"
-    },
-    {
-      "sourceId": "maisfutebol",
-      "sourceName": "Maisfutebol",
-      "color": "#4fc48a",
-      "title": "VÍDEO: Akturkoglu visita crianças palestinianas no Egito",
-      "link": "https://maisfutebol.iol.pt/internacional/kerem-akturkoglu/video-akturkoglu-visita-criancas-palestinianas-no-egito",
-      "pubDate": "Fri, 25 Dec 2026 18:36:02 +0000",
-      "description": "Antigo jogador do Benfica apelou ao fim da guerra na Faixa de Gaza",
-      "thumbnail": "https://img.iol.pt/image/id/6b2eb53ad34e08e17ee2e8e1/250"
-    },
-    {
-      "sourceId": "maisfutebol",
-      "sourceName": "Maisfutebol",
-      "color": "#4fc48a",
-      "title": "Namorada de Kiwior \"justifica\" cor do vestido no Natal: \"É só uma vez por ano...\"",
-      "link": "https://maisfutebol.iol.pt/mf-social/claudia-kowalczyk/namorada-de-kiwior-justifica-cor-do-vestido-no-natal-e-so-uma-vez-por-ano",
-      "pubDate": "Fri, 25 Dec 2026 18:30:16 +0000",
-      "description": "Claudia Kowalczyk opta pelo vermelho na noite da consoada e explica decisão nas redes sociais",
-      "thumbnail": "https://img.iol.pt/image/id/6b2e9c0cd34e08e17ee2e8b2/250"
+      "sourceId": "sapo",
+      "sourceName": "SAPO",
+      "color": "#9b7ee8",
+      "title": "Montenegro recusa \"vender ilusões” com \"medidas populistas\"",
+      "link": "https://eco.sapo.pt/2026/12/25/montenegro-evoca-alma-portuguesa-de-fernando-pessoa-no-natal-e-recusa-vender-ilusoes-com-medidas-populistas/",
+      "pubDate": "Fri, 25 Dec 2026 21:04:59 +0000",
+      "description": "Na mensagem natalícia, o primeiro-ministro reconheceu as dificuldades por que passam os portuguesas e frisou que o esforço para manter as contas públicas equilibradas “está a valer a pena”.",
+      "thumbnail": "https://thumbs.web.sapo.io/?H=539&W=959&crop=center&delay_optim=1&epic=V2%3AcaDrvEAg49uzfy168by3y7CP7Iddov3yo5IYTd7b8pclz59dSeZO2uysCIPdGPoau7O2bnS5y5dPk0Gu0nvzeJDaXDWsDuMig4gUN8r1mDbK%2FmnhTBn8qx92X12ZSwdA"
     },
     {
       "sourceId": "sapo",
@@ -160,6 +170,16 @@
       "pubDate": "Fri, 25 Dec 2026 19:16:31 +0000",
       "description": "No documento completo, a tecnológica revela que um funcionário desativou deliberadamente a monitorização de segurança e que a equipa de 17 agentes até voltou sozinha ao trabalho de engenharia.",
       "thumbnail": "https://thumbs.web.sapo.io/?H=675&W=1200&crop=center&delay_optim=1&epic=V2%3ANYdXeOP%2BzBTr3AdXKtWnDJunaOCxwWVQNMnTNZF5H4eqVi%2Bv0p%2FjLot49G9Tf916YBZMaOv8v%2BxX1%2FQ5YDtl6QjtT7gMGQi9rXVkKyT6DeT0CQzl50EqK8wsUMDW7E6U"
+    },
+    {
+      "sourceId": "sapo",
+      "sourceName": "SAPO",
+      "color": "#9b7ee8",
+      "title": "Kiev volta a ser alvo de ataques russos pouco depois do fim da trégua de Natal",
+      "link": "https://sapo.pt/artigo/kiev-volta-a-ser-alvo-de-ataques-russos-pouco-depois-do-fim-da-tregua-de-natal-6b2ef418a27590ca0edc80c4",
+      "pubDate": "Fri, 25 Dec 2026 23:21:00 +0000",
+      "description": "A Rússia retomou os ataques com mísseis contra a Ucrânia pouco mais de uma hora depois do fim da trégua de Natal. Foram ouvidas pelo menos duas explosões após um alerta de mísseis russos em Kiev e nos arredores da cidade.",
+      "thumbnail": "https://thumbs.web.sapo.io/?H=551&W=979&crop=center&delay_optim=1&epic=V2%3AqtXLL2F5GzVWDhOFrewFwBL62WR6sLgffvNmJcWDBSk3Yt8kneWb3B26QC6kDgIiPrh%2FVApB9MYrgV7k5kYLshhxwD0crw%2B1QLWVQ5LnSR%2BjZwyIGRcFDceEejywUAJa"
     },
     {
       "sourceId": "sapo",
@@ -182,74 +202,74 @@
       "thumbnail": "https://thumbs.web.sapo.io/?H=675&W=1200&crop=center&delay_optim=1&epic=V2%3AAiG9NQ%2FehAaCWZasjocpRPbUOUOmif2BXXL6JFki9Fmtww0KGBNvs53akz6RqbYXyUKIZzstAkRrd2uqcuaAPCK1VAsfQ7A8viyeiH1OVbOe0kwJb4ICzzbiqJSKZZbM"
     },
     {
-      "sourceId": "sapo",
-      "sourceName": "SAPO",
-      "color": "#9b7ee8",
-      "title": "Évora 'chumba' projeto de central solar de 475 milhões",
-      "link": "https://eco.sapo.pt/2026/12/25/camara-de-evora-da-parecer-desfavoravel-a-projeto-de-central-solar-de-475-milhoes/",
-      "pubDate": "Fri, 25 Dec 2026 13:58:54 +0000",
-      "description": "Autarquia vai emitir um parecer desfavorável ao projeto da central solar fotovoltaica Sol de Évora, que está em consulta pública, devido aos impactos ambientais e outros.",
-      "thumbnail": "https://thumbs.web.sapo.io/?H=719&W=1280&crop=center&delay_optim=1&epic=V2%3ALIywIod1ohLqPm1GQOdxOOnHlaeehLLVmg7GXOvmq02E0N125th1gt0ZkY4SLyFi0GQcG4BSjiX%2BLlr00GlX3Vc4OHdlfafHPqWAgBHO0MtwZDo12feD7HC7dbmmuX5j"
-    },
-    {
-      "sourceId": "sapo",
-      "sourceName": "SAPO",
-      "color": "#9b7ee8",
-      "title": "A “louça boa” que sai do armário pelo Natal: uma tradição que atravessa gerações",
-      "link": "https://24noticias.sapo.pt/atualidade/artigos/a-louca-boa-que-sai-do-armario-pelo-natal-uma-tradicao-que-atravessa-geracoes",
-      "pubDate": "Fri, 25 Dec 2026 15:39:00 +0000",
-      "description": "Há serviços de jantar que passam de pais para filhos, terrinas que ganham novas funções e pratos que saem dos armários apenas em ocasiões especiais. Entre a memória familiar e a evolução dos hábitos à mesa, a porcelana continua a ligar gerações....",
-      "thumbnail": "https://thumbs.web.sapo.io/?H=720&W=1280&crop=center&delay_optim=1&epic=V2%3ACUWb5P7MTURskmpCorMlgqrxOLK%2BlGPDWVuWpf1nUzYJc%2F3HOXa1HydAS3I9Jg93oDcXI9AGun3neywcQ5OTprcd0P27p3UVmk8VD7yFZXtU%2FlZT4eMGgGYG9Dm6ncLi6LyTR1vzX7bgRXnn3Ou8zRoPO%2FMJvGxP4RR76lLwxFA%3D"
+      "sourceId": "nam",
+      "sourceName": "Notícias ao Minuto",
+      "color": "#e07a5f",
+      "title": "Quatro petroleiros atingidos por explosões nas águas do estreito de Ormuz",
+      "link": "https://www.noticiasaominuto.com/mundo/3105063/irao-quatro-petroleiros-atingidos-por-explosoes-nas-aguas-do-estreito-de-ormuz#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+      "pubDate": "2026-12-25 23:51:35",
+      "description": "",
+      "thumbnail": "https://media-manager.noticiasaominuto.com/640/naom_69f8b0f4371df.webp"
     },
     {
       "sourceId": "nam",
       "sourceName": "Notícias ao Minuto",
       "color": "#e07a5f",
-      "title": "EUA: Mau tempo leva a cancelar mais de 400 voos e cortes de eletricidade",
-      "link": "https://www.noticiasaominuto.com/mundo/3105029/mau-tempo-provoca-cancelamento-de-mais-de-400-voos-e-cortes-de-eletricidade-nos-eua#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
-      "pubDate": "2026-12-25 20:25:39",
+      "title": "Madalena foi a 1.ª bebé a nascer na ULS da Região de Leiria este Natal",
+      "link": "https://www.noticiasaominuto.com/pais/3105064/madalena-foi-a-1-bebe-a-nascer-na-uls-da-regiao-de-leiria-este-natal#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+      "pubDate": "2026-12-25 23:48:35",
       "description": "",
-      "thumbnail": "https://media-manager.noticiasaominuto.com/640/naom_58c6dbf3a6c2d.webp"
+      "thumbnail": "https://media-manager.noticiasaominuto.com/640/naom_6b2f0024da05d.webp?crop_params=eyJsYW5kc2NhcGUiOnsiY3JvcFdpZHRoIjoxNTM2LCJjcm9wSGVpZ2h0Ijo4NjQsImNyb3BYIjowLCJjcm9wWSI6NDE1fX0="
     },
     {
       "sourceId": "nam",
       "sourceName": "Notícias ao Minuto",
       "color": "#e07a5f",
-      "title": "Pai Natal recheou-lhe a carteira? A chave do Euromilhões desta 6.ª-feira",
-      "link": "https://www.noticiasaominuto.com/pais/3105015/pai-natal-recheou-lhe-a-carteira-a-chave-do-euromilhoes-desta-6-feira#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
-      "pubDate": "2026-12-25 20:23:45",
+      "title": "EM DIRETO: Siga os rumores e os negócios do mercado de inverno",
+      "link": "https://www.noticiasaominuto.com/desporto/3104947/em-direto-siga-os-rumores-e-os-negocios-do-mercado-de-inverno#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+      "pubDate": "2026-12-25 23:44:27",
       "description": "",
-      "thumbnail": "https://media-manager.noticiasaominuto.com/640/naom_5797d276262ce.webp"
+      "thumbnail": "https://media-manager.noticiasaominuto.com/640/naom_6a5b385e8b8ed.webp?crop_params=eyJsYW5kc2NhcGUiOnsiY3JvcFdpZHRoIjoyNTYwLCJjcm9wSGVpZ2h0IjoxNDQwLCJjcm9wWCI6MCwiY3JvcFkiOjB9fQ=="
     },
     {
       "sourceId": "nam",
       "sourceName": "Notícias ao Minuto",
       "color": "#e07a5f",
-      "title": "Governo da Madeira ordena descontaminação após derrame de combustível",
-      "link": "https://www.noticiasaominuto.com/pais/3105028/governo-da-madeira-ordena-descontaminacao-apos-derrame-de-combustivel#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
-      "pubDate": "2026-12-25 20:16:58",
+      "title": "CDS-PP destaca mensagem \"cautelosa, humilde e responsável\" de Montenegro",
+      "link": "https://www.noticiasaominuto.com/politica/3105048/cds-pp-destaca-mensagem-cautelosa-humilde-e-responsavel-de-montenegro#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+      "pubDate": "2026-12-25 23:19:58",
       "description": "",
-      "thumbnail": "https://media-manager.noticiasaominuto.com/640/naom_52124c8ac294c.webp"
+      "thumbnail": "https://media-manager.noticiasaominuto.com/640/naom_6b2ef87ebdf78.webp?crop_params=eyJsYW5kc2NhcGUiOnsiY3JvcFdpZHRoIjo1ODYsImNyb3BIZWlnaHQiOjMyOSwiY3JvcFgiOjYsImNyb3BZIjo1MH19"
     },
     {
       "sourceId": "nam",
       "sourceName": "Notícias ao Minuto",
       "color": "#e07a5f",
-      "title": "Trump ataca democratas e imigrantes: \"Roubam, assassinam e matam\"",
-      "link": "https://www.noticiasaominuto.com/mundo/3105027/trump-ataca-os-democratas-e-os-imigrantes-na-sua-mensagem-de-natal#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
-      "pubDate": "2026-12-25 20:16:20",
+      "title": "Carlos Forbs pronuncia-se sobre rumores: \"AC Milan? Significaria muito\"",
+      "link": "https://www.noticiasaominuto.com/desporto/3105062/carlos-forbs-pronuncia-se-sobre-rumores-ac-milan-significaria-muito#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+      "pubDate": "2026-12-25 23:10:38",
       "description": "",
-      "thumbnail": "https://media-manager.noticiasaominuto.com/640/naom_59cc1925e920f.webp?crop_params=eyJsYW5kc2NhcGUiOnsiY3JvcFdpZHRoIjo1NDcyLCJjcm9wSGVpZ2h0IjozMDc4LCJjcm9wWCI6MCwiY3JvcFkiOjI0MH0sInBvcnRyYWl0Ijp7ImNyb3BXaWR0aCI6MjA1MiwiY3JvcEhlaWdodCI6MzY0OCwiY3JvcFgiOjU2MiwiY3JvcFkiOjB9fQ=="
+      "thumbnail": "https://media-manager.noticiasaominuto.com/640/naom_6b2ef644f1ed0.webp?crop_params=eyJsYW5kc2NhcGUiOnsiY3JvcFdpZHRoIjoyNDk5LCJjcm9wSGVpZ2h0IjoxNDA2LCJjcm9wWCI6MCwiY3JvcFkiOjEzMn0sInBvcnRyYWl0Ijp7ImNyb3BXaWR0aCI6OTM3LCJjcm9wSGVpZ2h0IjoxNjY2LCJjcm9wWCI6MTIwNiwiY3JvcFkiOjB9fQ=="
     },
     {
-      "sourceId": "nam",
-      "sourceName": "Notícias ao Minuto",
-      "color": "#e07a5f",
-      "title": "Atenção, Mourinho. Arsenal volta à carga por Vini Jr: \"De classe mundial\"",
-      "link": "https://www.noticiasaominuto.com/desporto/3105019/atencao-mourinho-arsenal-volta-a-carga-por-vini-jr-de-classe-mundial#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
-      "pubDate": "2026-12-25 20:11:03",
-      "description": "",
-      "thumbnail": "https://media-manager.noticiasaominuto.com/640/naom_6b2ec26f74777.webp?crop_params=eyJsYW5kc2NhcGUiOnsiY3JvcFdpZHRoIjoyNTYwLCJjcm9wSGVpZ2h0IjoxNDQwLCJjcm9wWCI6MCwiY3JvcFkiOjExNX0sInBvcnRyYWl0Ijp7ImNyb3BXaWR0aCI6OTYwLCJjcm9wSGVpZ2h0IjoxNzA3LCJjcm9wWCI6MTExNywiY3JvcFkiOjB9fQ=="
+      "sourceId": "pplware",
+      "sourceName": "Pplware",
+      "color": "#5bc4d4",
+      "title": "Recebeu dinheiro pelo Natal? Saiba se tem de comunicar ao Fisco e atenção às coimas",
+      "link": "https://pplware.sapo.pt/informacao/recebeu-dinheiro-pelo-natal-saiba-se-tem-de-comunicar-ao-fisco-e-atencao-as-coimas/",
+      "pubDate": "Fri, 25 Dec 2026 22:30:00 +0000",
+      "description": "É uma das prendas mais comuns nesta época: um envelope com dinheiro, uma transferência dos pais, dos avós ou de um tio. Mas nem sempre esse dinheiro é invisível para as Finanças. Dependendo do valor e de quem o oferece, pode haver Imposto do Selo a pagar e a obrigação é de quem recebe, não [&#8230;]",
+      "thumbnail": ""
+    },
+    {
+      "sourceId": "pplware",
+      "sourceName": "Pplware",
+      "color": "#5bc4d4",
+      "title": "IA já supera os humanos em algumas áreas, alerta Sam Altman! É preciso regulação urgente",
+      "link": "https://pplware.sapo.pt/informacao/ia-ja-supera-os-humanos-em-algumas-areas-alerta-sam-altman-e-preciso-regulacao-urgente/",
+      "pubDate": "Fri, 25 Dec 2026 21:30:00 +0000",
+      "description": "O CEO da OpenAI, Sam Altman, deixou um alerta sobre a evolução da Inteligência Artificial (IA). Segundo o responsável, os modelos atuais já conseguem superar os seres humanos em algumas áreas importantes, uma mudança que considera significativa e que exige uma resposta dos governos. Numa publicação ",
+      "thumbnail": ""
     },
     {
       "sourceId": "pplware",
@@ -279,26 +299,6 @@
       "link": "https://pplware.sapo.pt/motores/motor-eletrico-sem-imanes-permanentes-energia-sem-fios/",
       "pubDate": "Fri, 25 Dec 2026 18:00:24 +0000",
       "description": "Imagine que a tecnologia que utiliza para carregar o seu smartphone sem fios pode também ajudar a tornar os carros elétricos mais baratos, compactos e duradouros. Foi precisamente a um princípio semelhante que recorreram investigadores norte-americanos para resolver um dos desafios da indústria auto",
-      "thumbnail": ""
-    },
-    {
-      "sourceId": "pplware",
-      "sourceName": "Pplware",
-      "color": "#5bc4d4",
-      "title": "Quer trocar uma prenda de Natal? Saiba o que diz a lei sobre trocas, devoluções e garantias",
-      "link": "https://pplware.sapo.pt/informacao/quer-trocar-uma-prenda-de-natal-saiba-o-que-diz-a-lei-sobre-trocas-devolucoes-e-garantias/",
-      "pubDate": "Fri, 25 Dec 2026 18:00:00 +0000",
-      "description": "Recebeu uma prenda de Natal que não serve, não corresponde ao que pretendia ou simplesmente não lhe agradou? Antes de se deslocar à loja para tentar trocar o presente, há algumas regras que deve conhecer. Em Portugal, os direitos dos consumidores variam consoante o local onde o artigo foi comprado e",
-      "thumbnail": ""
-    },
-    {
-      "sourceId": "pplware",
-      "sourceName": "Pplware",
-      "color": "#5bc4d4",
-      "title": "ChatGPT vai perder o suporte oficial nos Macs com Intel em janeiro",
-      "link": "https://pplware.sapo.pt/inteligencia-artificial/chatgpt-vai-perder-o-suporte-oficial-nos-macs-com-intel-em-janeiro/",
-      "pubDate": "Fri, 25 Dec 2026 17:00:00 +0000",
-      "description": "Quem usa a aplicação do ChatGPT num Mac com processador Intel tem poucas semanas de suporte pela frente. A OpenAI marcou para janeiro o fim do apoio oficial a estes computadores, numa decisão que abrange também o Codex. Suporte termina a 15 de janeiro de 2027 Segundo a OpenAI, os Macs com Intel perd",
       "thumbnail": ""
     },
     {
