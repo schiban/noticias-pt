@@ -1,63 +1,83 @@
 {
-  "updated": "2027-01-01T02:23:14.034932+00:00",
+  "updated": "2027-01-01T09:59:46.655927+00:00",
   "articles": [
     {
       "sourceId": "observador",
       "sourceName": "Observador",
       "color": "#e8a84c",
-      "title": "As notícias das 2h",
-      "link": "https://observador.pt/programas/noticiario/as-noticias-das-2h-2515/",
-      "pubDate": "Fri, 01 Jan 2027 02:11:39 +0000",
-      "description": "As notícias na Rádio Observador. Aconteça o que acontecer.",
+      "title": "Luís Montenegro deseja não ter eleições em 2027",
+      "link": "https://observador.pt/liveblogs/luis-montenegro-deseja-nao-ter-eleicoes-em-2027/",
+      "pubDate": "Fri, 01 Jan 2027 09:48:31 +0000",
+      "description": "Ao Jornal de Notícias, o primeiro-ministro confidenciou que cumpre a tradição de comer as 12 passas no final do ano. Uma dessas passas terá reservado para o desejo de não eleições em 2027.",
+      "thumbnail": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:2000:1122:nowe:0:3/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/12/27210036/48329656.jpg"
+    },
+    {
+      "sourceId": "observador",
+      "sourceName": "Observador",
+      "color": "#e8a84c",
+      "title": "9h. Preço dos combustíveis deve voltar hoje a baixar",
+      "link": "https://observador.pt/programas/noticiario/as-noticias-das-9h-2579/",
+      "pubDate": "Fri, 01 Jan 2027 09:14:55 +0000",
+      "description": "Regressa o desconto sobre o ISP depois de ter sido retirado no dia de ontem. Raul Castro, falou pela primeira vez depois dos ataques norte americanos a Cuba.",
       "thumbnail": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:770:433:nowe:0:0/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/06/15153459/770-podcast-noticiario.png"
     },
     {
       "sourceId": "observador",
       "sourceName": "Observador",
       "color": "#e8a84c",
-      "title": "1h. PR diz que morte de António Damásio é perda irreparável",
-      "link": "https://observador.pt/programas/noticiario/as-noticias-da-1h-2491/",
-      "pubDate": "Fri, 01 Jan 2027 01:12:45 +0000",
-      "description": "António José Seguro descreve o neurologista como uma das figuras mais importantes do século na ciência. Ainda, ministra da Saúde garante mudanças significativas na rede de urgências para 2027.",
+      "title": "Raúl Castro: \"Superaremos todos os obstáculos\"",
+      "link": "https://observador.pt/liveblogs/uniao-europeia-inicia-proibicao-de-importacoes-de-gas-natural-liquefeito-da-russia/",
+      "pubDate": "Fri, 01 Jan 2027 08:56:34 +0000",
+      "description": "Raúl Castro, ex-presidente cubano, enviou uma mensagem ao povo cubano, falando pela primeira vez desde que os Estados Unidos fizeram um ataque a Havana.",
+      "thumbnail": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:2715:1529:nowe:0:160/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/06/06105658/gettyimages-627486086.jpg"
+    },
+    {
+      "sourceId": "observador",
+      "sourceName": "Observador",
+      "color": "#e8a84c",
+      "title": "8h. Luís Montenegro deseja não ter eleições em 2027",
+      "link": "https://observador.pt/programas/noticiario/as-noticias-das-8h-2625/",
+      "pubDate": "Fri, 01 Jan 2027 08:13:28 +0000",
+      "description": "O Primeiro-Ministro diz que o desejo deste ano é que não haja eleições até 2029. Ainda, Presidente da República lamenta a morte de António Damásio e fala numa “irreparável e dolorosa” perda.",
       "thumbnail": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:770:433:nowe:0:0/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/06/15153459/770-podcast-noticiario.png"
     },
     {
       "sourceId": "observador",
       "sourceName": "Observador",
       "color": "#e8a84c",
-      "title": "Cuba e os saudosistas de Che Guevara",
-      "link": "https://observador.pt/opiniao/cuba-e-os-saudosistas-de-che-guevara/",
-      "pubDate": "Fri, 01 Jan 2027 00:24:49 +0000",
-      "description": "O regime que sequestra os cubanos há quase três quartos de século, conseguiu mergulhar 95% da população na pobreza, para sustentar a riqueza dos restantes 5%  que gerem a fome dos primeiros",
-      "thumbnail": "https://wm.observador.pt/wm-op/wide-circle/https%3A%2F%2Fbordalo.observador.pt%2Fv2%2Frs%3Afill%3A303%3A303%2Fc%3A1254%3A1254%3Anowe%3A0%3A0%2Fq%3A100%2Ff%3Apng%2Fplain%2Fhttps%3A%2F%2Fs3.observador.pt%2Fwp-content%2Fuploads%2F2026%2F12%2F31143336%2Feugravata.png"
-    },
-    {
-      "sourceId": "observador",
-      "sourceName": "Observador",
-      "color": "#e8a84c",
-      "title": "Enquanto o pau vai e vem",
-      "link": "https://observador.pt/opiniao/enquanto-o-pau-vai-e-vem/",
-      "pubDate": "Fri, 01 Jan 2027 00:22:07 +0000",
-      "description": "O mundo de hoje é um mundo para o qual, pelo menos eu, não fui preparado.",
-      "thumbnail": "https://wm.observador.pt/wm-op/wide-circle/https%3A%2F%2Fbordalo.observador.pt%2Fv2%2Frs%3Afill%3A303%3A303%2Fc%3A1067%3A1067%3Anowe%3A0%3A173%2Fq%3A100%2Ff%3Apng%2Fplain%2Fhttps%3A%2F%2Fs3.observador.pt%2Fwp-content%2Fuploads%2F2026%2F02%2F09152750%2Fjoao-basto.jpeg"
-    },
-    {
-      "sourceId": "observador",
-      "sourceName": "Observador",
-      "color": "#e8a84c",
-      "title": "De que servem respostas que ninguém compreende?",
-      "link": "https://observador.pt/opiniao/de-que-servem-respostas-que-ninguem-compreende/",
-      "pubDate": "Fri, 01 Jan 2027 00:21:47 +0000",
-      "description": "Estamos habituados a pensar que obter a resposta a um problema e compreendê-lo são uma só coisa, inseparável. No entanto, a IA está a separar as duas coisas.",
-      "thumbnail": "https://wm.observador.pt/wm-op/wide-circle/https%3A%2F%2Fbordalo.observador.pt%2Fv2%2Frs%3Afill%3A303%3A303%2Fc%3A600%3A600%3Anowe%3A0%3A0%2Fq%3A100%2Ff%3Apng%2Fplain%2Fhttps%3A%2F%2Fs3.observador.pt%2Fwp-content%2Fuploads%2F2022%2F10%2F27190624%2Fmafalda-pratas-fernandes-467x467-acf-cropped.jpeg"
+      "title": "6h. Presidente cubano diz que é possível diálogo com EUA",
+      "link": "https://observador.pt/programas/noticiario/as-noticias-das-6h-2597/",
+      "pubDate": "Fri, 01 Jan 2027 06:14:15 +0000",
+      "description": "Miguel Díaz-Canel afirma que não deve haver ingerência nos assuntos internos do país nem condições prévias. Ainda, greve dos maquinistas da Metro Transportes do Sul regista adesão de 100%.",
+      "thumbnail": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:770:433:nowe:0:0/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/06/15153459/770-podcast-noticiario.png"
     },
     {
       "sourceId": "rtp",
       "sourceName": "RTP Notícias",
       "color": "#e05252",
-      "title": "22h Morreu o neurocientista António Damásio",
-      "link": "https://www.rtp.pt/noticias/noticiario-antena1/22h-morreu-o-neurocientista-antonio-damasio_a1_1788829",
-      "pubDate": "Thu, 31 Dec 2026 23:51:02 +0000",
+      "title": "Lituânia assumiu hoje a presidência rotativa da União Europeia",
+      "link": "https://www.rtp.pt/noticias/mundo/lituania-assumiu-hoje-a-presidencia-rotativa-da-uniao-europeia_n1788879",
+      "pubDate": "Fri, 01 Jan 2027 09:48:37 +0000",
+      "description": "&quot;União na ação, ação na união&quot; - foi o lema escolhido pelo país báltico para os próximos seis meses.",
+      "thumbnail": "https://cdn-images.rtp.pt/icm/noticias/images/12/1220826c712c00e895261cbeff4a459a.webp?w=350&amp;q=50&amp;auto=format"
+    },
+    {
+      "sourceId": "rtp",
+      "sourceName": "RTP Notícias",
+      "color": "#e05252",
+      "title": "Pelo menos dez pessoas morreram na Faixa de Gaza",
+      "link": "https://www.rtp.pt/noticias/guerra-no-medio-oriente/pelo-menos-dez-pessoas-morreram-na-faixa-de-gaza_n1788878",
+      "pubDate": "Fri, 01 Jan 2027 09:37:39 +0000",
+      "description": "Na Faixa de Gaza morreram pelo menos 10 pessoas esta sexta-feira, entre elas duas crianças, em ataques do exército israelita.",
+      "thumbnail": "https://cdn-images.rtp.pt/icm/noticias/images/5f/5f71a7ef795e0a8870c4284091fee3a1.JPG?w=350&amp;q=50&amp;auto=format"
+    },
+    {
+      "sourceId": "rtp",
+      "sourceName": "RTP Notícias",
+      "color": "#e05252",
+      "title": "9h Sobe para 21 o número de mortos nas estradas",
+      "link": "https://www.rtp.pt/noticias/noticiario-antena1/9h-sobe-para-21-o-numero-de-mortos-nas-estradas_a1_1788877",
+      "pubDate": "Fri, 01 Jan 2027 09:26:18 +0000",
       "description": "",
       "thumbnail": "https://cdn-images.rtp.pt/noticias/images/antena1_default.png?w=350&amp;q=50&amp;auto=format"
     },
@@ -65,41 +85,51 @@
       "sourceId": "rtp",
       "sourceName": "RTP Notícias",
       "color": "#e05252",
-      "title": "Morreu o médico e neurologista António Damásio",
-      "link": "https://www.rtp.pt/noticias/pais/morreu-o-medico-e-neurologista-antonio-damasio_n1788827",
-      "pubDate": "Thu, 31 Dec 2026 22:14:40 +0000",
-      "description": "Natural de Lisboa, destacou-se pelo estudo do cérebro humano e da relação entre razão e emoção.",
-      "thumbnail": "https://cdn-images.rtp.pt/icm/noticias/images/fd/fd847e1468e2e669ed62f755898ddfa3.jpg?w=350&amp;q=50&amp;auto=format"
+      "title": "UE inicia proibição de importações de gás natural liquefeito da Rússia",
+      "link": "https://www.rtp.pt/noticias/mundo/ue-inicia-proibicao-de-importacoes-de-gas-natural-liquefeito-da-russia_n1788854",
+      "pubDate": "Fri, 01 Jan 2027 09:25:18 +0000",
+      "description": "A proibição da União Europeia (UE) de importar gás natural liquefeito (GNL) da Rússia entra hoje em vigor, como parte dos esforços do bloco europeu para privar Moscovo das receitas utilizadas para financiar a guerra contra a Ucrânia.",
+      "thumbnail": "https://cdn-images.rtp.pt/icm/noticias/images/c4/c4020823a5e179324a5005ad46e61d25.jpg?w=350&amp;q=50&amp;auto=format"
     },
     {
       "sourceId": "rtp",
       "sourceName": "RTP Notícias",
       "color": "#e05252",
-      "title": "21h João Sacadura Pinhão é o novo presidente da Parpública",
-      "link": "https://www.rtp.pt/noticias/noticiario-antena1/21h-joao-sacadura-pinhao-e-o-novo-presidente-da-parpublica_a1_1788826",
-      "pubDate": "Thu, 31 Dec 2026 21:31:04 +0000",
-      "description": "",
-      "thumbnail": "https://cdn-images.rtp.pt/noticias/images/antena1_default.png?w=350&amp;q=50&amp;auto=format"
+      "title": "Pequim ameaça retaliar contra EUA por restrições a veículos ligados à China",
+      "link": "https://www.rtp.pt/noticias/economia/pequim-ameaca-retaliar-contra-eua-por-restricoes-a-veiculos-ligados-a-china_n1788853",
+      "pubDate": "Fri, 01 Jan 2027 09:19:00 +0000",
+      "description": "A China anunciou hoje que vai adotar medidas de retaliação contra os Estados Unidos, após a promulgação de uma lei que restringe a importação, o fabrico e a venda no país de veículos com ligações à China.",
+      "thumbnail": "https://cdn-images.rtp.pt/icm/noticias/images/51/5115f4c152e2a6f48b913a1759465a40.webp?w=350&amp;q=50&amp;auto=format"
     },
     {
-      "sourceId": "rtp",
-      "sourceName": "RTP Notícias",
-      "color": "#e05252",
-      "title": "Triatlo. Vasco Vilaça já pensa nos Jogos Olímpicos de 2028",
-      "link": "https://www.rtp.pt/noticias/desporto/triatlo-vasco-vilaca-ja-pensa-nos-jogos-olimpicos-de-2028_v1788825",
-      "pubDate": "Thu, 31 Dec 2026 21:03:48 +0000",
-      "description": "Vasco Vilaça sagrou-se este ano campeão do mundo de triatlo. O atleta quer revalidar o título mundial em 2027 e ser campeão olímpico em 2028.",
-      "thumbnail": "https://cdn-images.rtp.pt/icm/images/79/793f2a8ddeec4fcf3e24b73f2f4b7b75_N.jpg?"
+      "sourceId": "maisfutebol",
+      "sourceName": "Maisfutebol",
+      "color": "#4fc48a",
+      "title": "Danilo Pereira titular em mais um tropeção do Al Ittihad na Liga saudita",
+      "link": "https://maisfutebol.iol.pt/arabia-saudita/made-in/danilo-pereira-titular-em-mais-um-tropecao-do-al-ittihad-na-liga-saudita",
+      "pubDate": "Fri, 1 Jan 2027 09:48:30 +0000",
+      "description": "Conjunto de Jeddah sofreu o empate frente al Al Taawoun já em tempo de compensação",
+      "thumbnail": "https://img.iol.pt/image/id/698b9046d34e92a34498b2be/250"
     },
     {
-      "sourceId": "rtp",
-      "sourceName": "RTP Notícias",
-      "color": "#e05252",
-      "title": "Pão vai ficar mais caro a partir de 1 de janeiro",
-      "link": "https://www.rtp.pt/noticias/economia/pao-vai-ficar-mais-caro-a-partir-de-1-de-janeiro_v1788824",
-      "pubDate": "Thu, 31 Dec 2026 20:48:50 +0000",
-      "description": "O pão vai ficar mais caro em 2027. O aumento do preço deve-se à subida dos custos de produção, dos combustíveis e da energia.",
-      "thumbnail": "https://cdn-images.rtp.pt/icm/noticias/images/b2/b2e1996221cfb9550bda72215c57f043.jpg?w=350&amp;q=50&amp;auto=format"
+      "sourceId": "maisfutebol",
+      "sourceName": "Maisfutebol",
+      "color": "#4fc48a",
+      "title": "Torreense oficializa contratação de Alessandro Burlamaqui",
+      "link": "https://maisfutebol.iol.pt/ii-liga/transferencias/torreense-oficializa-contratacao-de-alessandro-burlamaqui",
+      "pubDate": "Fri, 1 Jan 2027 09:35:00 +0000",
+      "description": "Médio peruano assinou até 2029 pelo emblema da II Liga",
+      "thumbnail": "https://img.iol.pt/image/id/6b377351d34e6bd88742d1f3/250"
+    },
+    {
+      "sourceId": "maisfutebol",
+      "sourceName": "Maisfutebol",
+      "color": "#4fc48a",
+      "title": "Hoje vai ser notícia",
+      "link": "https://maisfutebol.iol.pt/hoje-vai-ser-noticia/desporto-hoje/hoje-vai-ser-noticia-179879040",
+      "pubDate": "Fri, 1 Jan 2027 08:00:00 +0000",
+      "description": "Jogo grande na Arábia Saudita, conferência de imprensa de Paulo Fonseca, treino aberto no Dragão a abrir 2027",
+      "thumbnail": "https://img.iol.pt/image/id/6a038497d34e28842c83f605/250"
     },
     {
       "sourceId": "maisfutebol",
@@ -120,36 +150,6 @@
       "pubDate": "Thu, 31 Dec 2026 18:38:00 +0000",
       "description": "Clube espanhol confirma chegada do jovem, ex-Manchester United, para a academia",
       "thumbnail": "https://img.iol.pt/image/id/6aeb710ed34e5a653d732d62/250"
-    },
-    {
-      "sourceId": "maisfutebol",
-      "sourceName": "Maisfutebol",
-      "color": "#4fc48a",
-      "title": "Novo problema no Real Madrid: Endrick enfrenta longa paragem",
-      "link": "https://maisfutebol.iol.pt/internacional/real-madrid/real-madrid-endrick-com-fratura-do-primeiro-metatarso-e-com-longa-paragem",
-      "pubDate": "Thu, 31 Dec 2026 18:23:00 +0000",
-      "description": "Clube confirma lesão do jovem brasileiro. Ausência estimada entre três a cinco meses, devido a fratura do primeiro metatarso do pé esquerdo",
-      "thumbnail": "https://img.iol.pt/image/id/6af2d009d34e9ce6f1b43c55/250"
-    },
-    {
-      "sourceId": "maisfutebol",
-      "sourceName": "Maisfutebol",
-      "color": "#4fc48a",
-      "title": "Más notícias para Mourinho: Courtois vai parar entre três a quatro semanas",
-      "link": "https://maisfutebol.iol.pt/real-madrid/internacional/mas-noticias-para-mourinho-courtois-vai-parar-entre-tres-a-quatro-semanas",
-      "pubDate": "Thu, 31 Dec 2026 17:35:00 +0000",
-      "description": "Guarda-redes belga torceu tornozelo no último treino de 2026 e só deverá regressar em fevereiro",
-      "thumbnail": "https://img.iol.pt/image/id/6328db610cf2ea4f0a5d3491/250"
-    },
-    {
-      "sourceId": "maisfutebol",
-      "sourceName": "Maisfutebol",
-      "color": "#4fc48a",
-      "title": "Da gaivota reanimada ao leilão de um dedo: as mais inacreditáveis histórias de 2026",
-      "link": "https://maisfutebol.iol.pt/incrivel/2026/da-gaivota-reanimada-ao-leilao-de-um-dedo-as-mais-inacreditaveis-historias-de-2026",
-      "pubDate": "Thu, 31 Dec 2026 17:00:00 +0000",
-      "description": "Há também improváveis invasores de campo (até um bebé…), sabotadores do VAR, cortes de bola que provocam o caos no trânsito, um salto para o “abismo” e muito, muito mais, tudo para ler, rir, arregalar os olhos e abrir a boca de espanto neste “Jornal do Incrível” do Maisfutebol",
-      "thumbnail": "https://img.iol.pt/image/id/6b358d85d34e6bd88742d11c/250"
     },
     {
       "sourceId": "sapo",
@@ -205,51 +205,61 @@
       "sourceId": "nam",
       "sourceName": "Notícias ao Minuto",
       "color": "#e07a5f",
-      "title": "Trump nomeia Lee Zeldin embaixador interino dos EUA junto da ONU",
-      "link": "https://www.noticiasaominuto.com/mundo/3107348/trump-nomeia-lee-zeldin-embaixador-interino-dos-eua-junto-da-onu#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
-      "pubDate": "2026-12-31 22:42:47",
+      "title": "Hull City não sabe do paradeiro de Robinio Vaz: \"Situação muito estranha\"",
+      "link": "https://www.noticiasaominuto.com/desporto/3107441/hull-city-nao-sabe-do-paradeiro-de-robinio-vaz-situacao-muito-estranha#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+      "pubDate": "2027-01-01 09:55:20",
       "description": "",
-      "thumbnail": "https://media-manager.noticiasaominuto.com/640/naom_6b36da7770222.webp"
+      "thumbnail": "https://media-manager.noticiasaominuto.com/640/naom_6b37749912f6d.webp?crop_params=eyJsYW5kc2NhcGUiOnsiY3JvcFdpZHRoIjoyMDQ4LCJjcm9wSGVpZ2h0IjoxMTUyLCJjcm9wWCI6MTgwLCJjcm9wWSI6NzZ9fQ=="
     },
     {
       "sourceId": "nam",
       "sourceName": "Notícias ao Minuto",
       "color": "#e07a5f",
-      "title": "Wall Street com saldo positivo num ano marcado pela guerra e pela IA",
-      "link": "https://www.noticiasaominuto.com/economia/3107347/wall-street-com-saldo-positivo-num-ano-marcado-pela-guerra-e-pela-ia#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
-      "pubDate": "2026-12-31 22:39:56",
+      "title": "O que esperar do mercado de inverno? \"O que nasce torto...\"",
+      "link": "https://www.noticiasaominuto.com/desporto/3107419/i-liga-mercado-de-inverno-atrai-clubes-que-falharam-contratacoes-de-verao#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+      "pubDate": "2027-01-01 09:33:47",
       "description": "",
-      "thumbnail": "https://media-manager.noticiasaominuto.com/640/naom_6b36d9c32902b.webp"
+      "thumbnail": "https://media-manager.noticiasaominuto.com/640/naom_6270226021fec.webp"
     },
     {
       "sourceId": "nam",
       "sourceName": "Notícias ao Minuto",
       "color": "#e07a5f",
-      "title": "Morreu António Damásio, médico e neurologista, aos 82 anos",
-      "link": "https://www.noticiasaominuto.com/pais/3107341/morreu-antonio-damasio-medico-e-neurologista-aos-82-anos#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
-      "pubDate": "2026-12-31 22:14:14",
+      "title": "\"Se o Sporting for ao mercado a preparar o futuro, haverá mais mudanças\"",
+      "link": "https://www.noticiasaominuto.com/desporto/3107420/i-liga-sporting-pode-destoar-dos-rivais-no-mercado-diogo-boa-alma#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+      "pubDate": "2027-01-01 09:31:37",
       "description": "",
-      "thumbnail": "https://media-manager.noticiasaominuto.com/640/naom_6b36d3e7a7132.webp?crop_params=eyJwb3J0cmFpdCI6eyJjcm9wV2lkdGgiOjc2OSwiY3JvcEhlaWdodCI6MTM2NywiY3JvcFgiOjQwMCwiY3JvcFkiOjIxNn19"
+      "thumbnail": "https://media-manager.noticiasaominuto.com/640/naom_6b2af8173b1ce.webp?crop_params=eyJsYW5kc2NhcGUiOnsiY3JvcFdpZHRoIjoyMDQ4LCJjcm9wSGVpZ2h0IjoxMTUyLCJjcm9wWCI6NDExLCJjcm9wWSI6NDA3fX0="
     },
     {
       "sourceId": "nam",
       "sourceName": "Notícias ao Minuto",
       "color": "#e07a5f",
-      "title": "Macron pede manutenção do apoio a Kiev no discurso de Ano Novo",
-      "link": "https://www.noticiasaominuto.com/mundo/3107337/macron-pede-manutencao-do-apoio-a-kiev-no-discurso-de-ano-novo#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
-      "pubDate": "2026-12-31 21:31:48",
+      "title": "Combustíveis descem 1,48% em Cabo Verde, mas gás butano sobe",
+      "link": "https://www.noticiasaominuto.com/economia/3107440/combustiveis-descem-1-48-em-cabo-verde-mas-gas-butano-sobe#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+      "pubDate": "2027-01-01 09:31:27",
       "description": "",
-      "thumbnail": "https://media-manager.noticiasaominuto.com/640/naom_6b36c9d313af7.webp"
+      "thumbnail": "https://media-manager.noticiasaominuto.com/640/naom_6b3772932bc9c.webp"
     },
     {
       "sourceId": "nam",
       "sourceName": "Notícias ao Minuto",
       "color": "#e07a5f",
-      "title": "Díaz-Canel afirma que \"diálogo respeitoso\" com EUA é possível após ataque",
-      "link": "https://www.noticiasaominuto.com/mundo/3107331/diaz-canel-afirma-que-dialogo-respeitoso-com-eua-e-possivel-apos-ataque#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
-      "pubDate": "2026-12-31 20:22:52",
+      "title": "Moçambique entra em 2027 com falta de chuva e temperaturas acima da média",
+      "link": "https://www.noticiasaominuto.com/mundo/3107439/mocambique-entra-em-2027-com-falta-de-chuva-e-temperaturas-acima-da-media#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+      "pubDate": "2027-01-01 09:27:43",
       "description": "",
-      "thumbnail": "https://media-manager.noticiasaominuto.com/640/naom_6b36b9a71f82b.webp"
+      "thumbnail": "https://media-manager.noticiasaominuto.com/640/naom_6b3771a2f2d35.webp"
+    },
+    {
+      "sourceId": "pplware",
+      "sourceName": "Pplware",
+      "color": "#5bc4d4",
+      "title": "Carregar o carro elétrico na autoestrada ficou mais simples, mas pode sair caro",
+      "link": "https://pplware.sapo.pt/motores/carregar-o-carro-eletrico-na-autoestrada-ficou-mais-simples-mas-pode-sair-caro/",
+      "pubDate": "Fri, 01 Jan 2027 09:00:19 +0000",
+      "description": "Quem viaja de carro elétrico pela Europa conhece bem o ritual incómodo de instalar mais uma aplicação só para carregar a bateria uma vez. Essa dor de cabeça começa a desaparecer a partir de hoje, 1 de janeiro de 2027. A União Europeia passou a exigir que os postos rápidos nas principais autoestradas",
+      "thumbnail": ""
     },
     {
       "sourceId": "pplware",
@@ -289,16 +299,6 @@
       "link": "https://pplware.sapo.pt/sapo/sapo-apps/vai-beber-na-passagem-de-ano-esta-app-acompanha-a-sua-taxa-de-alcool-no-sangue/",
       "pubDate": "Thu, 31 Dec 2026 18:00:00 +0000",
       "description": "Na noite de passagem de ano, em que os brindes e as celebrações fazem parte da tradição, há uma aplicação que ajuda a perceber como evolui a taxa de álcool no sangue e quanto tempo poderá demorar até o organismo eliminar o álcool consumido. Chama-se Taxa e foi desenvolvida por Ruben Marques, profiss",
-      "thumbnail": ""
-    },
-    {
-      "sourceId": "pplware",
-      "sourceName": "Pplware",
-      "color": "#5bc4d4",
-      "title": "Moneymaxxing: a tendência viral que promete melhorar as finanças pessoais",
-      "link": "https://pplware.sapo.pt/internet/moneymaxxing-a-tendencia-viral-que-promete-melhorar-as-financas-pessoais/",
-      "pubDate": "Thu, 31 Dec 2026 17:00:00 +0000",
-      "description": "O chamado moneymaxxing está a ganhar popularidade nas redes sociais, com dicas para tirar o máximo partido de cada euro. Apesar do nome moderno, esta tendência assenta em princípios de gestão financeira conhecidos há muitos anos. Será uma estratégia a adotar em 2027? O conceito de moneymaxxing segue",
       "thumbnail": ""
     },
     {
